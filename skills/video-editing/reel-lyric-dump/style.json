@@ -1,0 +1,35 @@
+{
+  "name": "lyric-dump",
+  "size": [1080, 1920],
+  "fps": 30,
+  "fonts": {
+    "_note": "First existing file wins (paths relative to the skill folder are allowed). Drop a .ttf into assets/fonts/ to override on any OS.",
+    "serif_italic": ["assets/fonts/serif_italic.ttf", "C:/Windows/Fonts/timesi.ttf", "/System/Library/Fonts/Supplemental/Times New Roman Italic.ttf",
+                     "/usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Italic.ttf"],
+    "bold_sans": ["assets/fonts/bold_sans.ttf", "C:/Windows/Fonts/arialbd.ttf", "/System/Library/Fonts/Supplemental/Arial Bold.ttf",
+                  "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"],
+    "devanagari": ["assets/fonts/devanagari.ttf", "C:/Windows/Fonts/Nirmala.ttc", "/System/Library/Fonts/Supplemental/Devanagari Sangam MN.ttc",
+                   "/usr/share/fonts/truetype/noto/NotoSansDevanagari-Regular.ttf", "/usr/share/fonts/opentype/noto/NotoSansDevanagari-Regular.ttf"]
+  },
+  "colors": {"red": [222, 18, 28], "white": [255, 255, 255], "cream": [255, 236, 170], "black": [0, 0, 0]},
+  "text_styles": {
+    "serif_red":   {"font": "serif_italic", "size": 120, "color": "red"},
+    "serif_white": {"font": "serif_italic", "size": 62, "color": "white"},
+    "bold_red":    {"font": "bold_sans", "size": 150, "color": "red"},
+    "deva_white":  {"font": "devanagari", "size": 64, "color": "white"},
+    "end_bold":    {"font": "bold_sans", "size": 130, "color": "red"}
+  },
+  "pacing": {
+    "burst_frames": 2,
+    "burst_percentile": 65,
+    "hold_push_in": 0.06,
+    "max_hold_s": 1.4,
+    "phrase_gap_s": 0.35,
+    "max_words_per_phrase": 4,
+    "end_card_s": 1.3,
+    "default_song_s": 12
+  },
+  "grade": {"contrast": 1.06, "saturation": 1.08, "lut": null},
+  "safe_area": {"top": 250, "bottom": 1500},
+  "audio": {"lufs": -14}
+}

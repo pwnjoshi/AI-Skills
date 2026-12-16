@@ -1,0 +1,4 @@
+# optional: vocal separation for better lyric timing (~300 MB with CPU torch)
+torch
+torchaudio
+demucs>=4.0
