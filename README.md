@@ -1,38 +1,53 @@
 # AI-Skills
 
-A collection of [Claude Code skills](https://docs.claude.com/en/docs/claude-code/skills), grouped by category. Each skill is a self-contained folder: a `SKILL.md` that Claude reads, plus the scripts, config and examples it needs.
+Skills and frameworks for AI coding agents. Every skill follows the open **Agent Skills** format (a folder with a `SKILL.md`), so the same folder works in any tool that supports it: Claude Code, OpenAI Codex, Gemini CLI, GitHub Copilot and others.
 
-## Skills
+## Catalog
 
 | Category | Skill | What it does |
 |---|---|---|
-| [video-editing](video-editing/) | [reel-paper-lime](video-editing/reel-paper-lime/) | Turns raw talking-head phone takes into a 9:16 reel with tight cuts, karaoke captions with lime keywords, off-white "paper" line-art scenes, pop-in cards, and a music + SFX mix |
+| [video-editing](skills/video-editing/) | [reel-paper-lime](skills/video-editing/reel-paper-lime/) | Raw talking-head takes → 9:16 reel with tight cuts, karaoke captions, paper line-art scenes, pop-in cards and a music mix |
 
-More categories will be added as new folders (for example `design/` or `writing/`).
+## Install
 
-## Install a skill
-
-Copy the skill folder (not the category folder) into your Claude Code skills directory:
-
-```powershell
+```bash
 git clone https://github.com/pwnjoshi/AI-Skills
-Copy-Item -Recurse AI-Skills\video-editing\reel-paper-lime "$env:USERPROFILE\.claude\skills\"
+cd AI-Skills
+./install.sh list                              # see all skills
+./install.sh reel-paper-lime --tool claude     # one skill
+./install.sh all --tool agents                 # everything
 ```
+On Windows, use `.\install.ps1 reel-paper-lime -Tool claude` instead.
 
-On macOS or Linux the target is `~/.claude/skills/`. Restart Claude Code, then ask for the skill by name (for example `/reel-paper-lime`) or describe the task.
+| `--tool` | Installs to | Status |
+|---|---|---|
+| `claude` | `~/.claude/skills/` | tested |
+| `agents` | `~/.agents/skills/` | cross-tool folder, reported; check your tool's docs |
+| `codex` | `~/.codex/skills/` | reported; check the OpenAI Codex docs |
+| `gemini` | `~/.gemini/skills/` | reported; check the Gemini CLI docs |
+| `copilot` | `<project>/.github/skills/` (use `--project`) | reported; check the GitHub Copilot docs |
+| any other | `--dest /path/to/skills` | your tool's skills folder |
 
-Each skill's `SKILL.md` lists its own setup steps and requirements.
+After installing, restart the tool. Then describe the task (for example "edit these takes into a reel") or call the skill by name.
 
-## Layout
+Each skill has its own one-time setup in `scripts/setup.ps1` (Windows) or `scripts/setup.sh` (macOS/Linux).
+
+## Repository layout
 
 ```
 AI-Skills/
-├── README.md
-└── <category>/
-    ├── README.md
-    └── <skill-name>/
-        ├── SKILL.md        # instructions + workflow Claude follows
-        ├── style.json      # tunable constants (if any)
-        ├── scripts/        # tools the skill runs
-        └── examples/       # reference inputs/plans
+├── skills/<category>/<skill-name>/   ← one self-contained skill per folder
+│   ├── SKILL.md                      what the agent reads: frontmatter + workflow + checklist
+│   ├── references/                   long docs, loaded only when needed
+│   ├── scripts/                      deterministic tools + requirements.txt + setup
+│   ├── examples/                     a real worked example
+│   └── style.json / config           tunable values (optional)
+├── frameworks/                       shared code that is not a skill on its own
+├── templates/skill-template/         copy this to start a new skill
+├── tools/validate.py                 checks every skill (also runs in CI)
+├── install.sh / install.ps1
+└── CONTRIBUTING.md
 ```
+
+## Add a skill
+See [CONTRIBUTING.md](CONTRIBUTING.md).
