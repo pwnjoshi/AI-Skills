@@ -7,7 +7,6 @@ Skills and frameworks for AI coding agents. Every skill follows the open **Agent
 | Category | Skill | What it does |
 |---|---|---|
 | [video-editing](skills/video-editing/) | [reel-paper-lime](skills/video-editing/reel-paper-lime/) | Raw talking-head takes → 9:16 reel with tight cuts, karaoke captions, paper line-art scenes, pop-in cards and a music mix |
-| [video-editing](skills/video-editing/) | [reel-lyric-dump](skills/video-editing/reel-lyric-dump/) | Your photos/clips + a song → beat-synced lyric photo-dump reel (flash cuts, word-by-word lyrics incl. Devanagari, end card); suggests trending songs, exports a music-free file for Instagram's licensed audio |
 
 ## Install
 
