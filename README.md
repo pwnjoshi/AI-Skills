@@ -51,3 +51,7 @@ AI-Skills/
 
 ## Add a skill
 See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+[MIT](LICENSE). Music, sound effects, fonts and footage you use with these skills keep their own licences.
