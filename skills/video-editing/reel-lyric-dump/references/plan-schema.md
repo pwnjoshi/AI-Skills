@@ -5,9 +5,10 @@
 ```json
 {
   "song": "song.wav", "dur": 11.0,
+  "tempo": 129.2, "grid": [0.07, 0.534, 0.998, "..."],
   "segments": [
-    {"t0": 0.0, "t1": 1.2, "mode": "hold", "clip": 18, "path": "...", "kind": "video", "src_t": 2.5},
-    {"t0": 1.2, "t1": 1.267, "mode": "burst", "clip": 5, "path": "...", "kind": "photo", "src_t": 0.0}
+    {"t0": 0.0, "t1": 0.998, "mode": "hold", "clip": 18, "path": "...", "kind": "video", "src_t": 2.5},
+    {"t0": 0.998, "t1": 1.056, "mode": "burst", "clip": 5, "path": "...", "kind": "photo", "src_t": 0.0}
   ],
   "texts": [
     {"text": "Ankhe", "t0": 9.1, "t1": 9.8, "style": "serif_red", "x": 370, "y": 560, "fx": null},
@@ -18,12 +19,15 @@
 }
 ```
 
+## grid
+`grid` lists the beat times, nudged onto real drum onsets. **Every segment boundary must be a grid beat or an even subdivision of one** (1/2, 1/4, 1/8). This is what makes the edit hit the beat. If you hand-edit times, take them from the grid, then run `beatcheck.py` on the render.
+
 ## segments
 Segments must tile `0 … end_card.t0` with no gaps, in order.
 
 | key | meaning |
 |---|---|
-| `mode` | `hold`: one clip under a sung phrase, with a slow push-in. `burst`: a 2-frame flash. `beat`: one clip per beat. |
+| `mode` | `hold`: one clip under a sung phrase, with a slow push-in. `burst`: a flash cut on a beat subdivision (1/8 beat ≈ 2 frames). `beat`: one clip per beat. |
 | `clip` / `path` / `kind` | Ids from `clips.json`. `kind` is `video` or `photo`. |
 | `src_t` | Where in the source video to start, in seconds. Ignored for photos. |
 

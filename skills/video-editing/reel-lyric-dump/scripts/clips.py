@@ -1,6 +1,6 @@
 """Scan folders of clips and photos and rank them.
 
-python clips.py FOLDER_OR_FILE [...] --out WORK [--max 80]
+python clips.py FOLDER_OR_FILE [...] --out WORK [--max 80] [--videos-only | --photos-only]
 
 Per item: duration, sharpness, brightness, motion; for videos the best 1.5 s window (sharp, lit, not shaky).
 Writes WORK/clips.json (best first) and WORK/clips_sheet.jpg (numbered thumbnails) - look at the sheet and drop
@@ -48,6 +48,7 @@ def metrics(f):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('inputs', nargs='+'); ap.add_argument('--out', required=True); ap.add_argument('--max', type=int, default=80)
+    ap.add_argument('--videos-only', action='store_true'); ap.add_argument('--photos-only', action='store_true')
     a = ap.parse_args(); os.makedirs(a.out, exist_ok=True)
     paths = []
     for p in a.inputs:
@@ -55,6 +56,9 @@ def main():
             for dp, _, fs in os.walk(p):
                 paths += [os.path.join(dp, f) for f in sorted(fs) if f.lower().endswith(VID + IMG)]
         elif p.lower().endswith(VID + IMG): paths.append(p)
+    if a.videos_only: paths = [p for p in paths if p.lower().endswith(VID)]
+    if a.photos_only: paths = [p for p in paths if p.lower().endswith(IMG)]
+    print(f'scanning {len(paths)} files...', flush=True)
     items = []
     for p in paths:
         try:
@@ -68,7 +72,7 @@ def main():
                 if dur < 0.5: continue
                 fr = frames(p)
                 if len(fr) == 0: continue
-                ms = np.array([metrics(x) for x in fr]); mot = np.r_[0, np.abs(np.diff(fr.astype(np.float32), axis=0)).mean((1, 2, 3))]
+                ms = np.array([metrics(x) for x in fr]); mot = np.abs(np.diff(fr.astype(np.float32), axis=0)).mean((1, 2, 3)); mot = np.r_[mot[:1] if len(mot) else [0.0], mot]  # no free pass for the first sample
                 sc = np.log1p(ms[:, 0]) * np.clip((ms[:, 1] - 20) / 60, 0, 1) * np.clip(1.4 - mot / 40, 0.2, 1)
                 win = 3; best = int(np.argmax(np.convolve(sc, np.ones(win) / win, 'valid'))) if len(sc) >= win else int(np.argmax(sc))
                 k = min(best + 1, len(fr) - 1)

@@ -4,7 +4,7 @@ python song.py SONG.mp3 --out WORK [--start 42.5] [--dur 12]
 
 Without --start, picks the window of --dur seconds with the strongest rhythmic energy (usually the hook)
 and snaps it to a beat. Writes WORK/song.wav (the section, 48 kHz stereo) and WORK/song.json:
-  {source, start, dur, tempo, beats:[t...], strength:[0..1 per beat], hits:[strong onset times]}
+  {source, start, dur, tempo, beats:[t...], strength:[0..1 per beat], hits:[strong onset times], onsets:[all drum onsets]}
 """
 import argparse, json, os, subprocess
 import numpy as np
@@ -36,9 +36,11 @@ def main():
     else:
         start = a.start
     seg = load(a.song, sr, start, dur)
-    tempo, bt = librosa.beat.beat_track(y=seg, sr=sr)
+    perc = librosa.effects.percussive(seg)  # beat-track on drums only: vocals and pads smear the beat
+    env = librosa.onset.onset_strength(y=perc, sr=sr); et = librosa.times_like(env, sr=sr)
+    tempo, bt = librosa.beat.beat_track(onset_envelope=env, sr=sr, tightness=120)
     beats = librosa.frames_to_time(bt, sr=sr)
-    env = librosa.onset.onset_strength(y=seg, sr=sr); et = librosa.times_like(env, sr=sr)
+    onsets = librosa.onset.onset_detect(onset_envelope=env, sr=sr, units='time')
     strength = []
     for i, b in enumerate(beats):
         e = beats[i + 1] if i + 1 < len(beats) else dur
@@ -49,7 +51,8 @@ def main():
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(start), '-t', str(dur), '-i', a.song, '-ac', '2', '-ar', '48000',
                     '-af', f'afade=t=out:st={max(0, dur - 0.35)}:d=0.35', os.path.join(a.out, 'song.wav')], check=True)
     info = dict(source=os.path.abspath(a.song), start=round(start, 3), dur=round(dur, 3), tempo=round(float(np.atleast_1d(tempo)[0]), 1),
-                beats=[round(float(b), 3) for b in beats], strength=strength, hits=hits)
+                beats=[round(float(b), 3) for b in beats], strength=strength, hits=hits,
+                onsets=[round(float(t), 3) for t in onsets])
     json.dump(info, open(os.path.join(a.out, 'song.json'), 'w'), indent=1)
     print(f"section {start:.2f}-{start + dur:.2f}s of {total:.1f}s | tempo {info['tempo']} | {len(beats)} beats | {len(hits)} hits")
 

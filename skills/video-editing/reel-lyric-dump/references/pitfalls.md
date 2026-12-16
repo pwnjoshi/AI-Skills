@@ -1,5 +1,12 @@
 # Known pitfalls
 
+- **Off-beat cuts:** the main way this style fails. Causes found in testing:
+  - bursts chopped every N frames from wherever the beat started, instead of on beat subdivisions;
+  - held shots starting when a lyric word starts, between beats;
+  - beat tracking on the full mix, where vocals smear it.
+
+  The planner now beat-tracks on the drums only, nudges beats onto real onsets, and cuts only on the grid. `beatcheck.py` proves it on the rendered file. One frame (33 ms at 30 fps) is the best achievable precision.
+
 - **Lyrics:** whisper invents words on sung audio, even with the vocals separated. The draft is only for finding where singing happens. The real words always come from the user.
 - **Wrong line placement:** `--text` puts lines into sung regions in order. If backing vocals or ad-libs create extra regions, pin the line with `[start-end]`.
 - **Devanagari and other complex scripts:** text is drawn by ffmpeg with HarfBuzz shaping, so conjuncts like क्क render correctly. Pillow alone breaks them. If an ffmpeg build lacks `--enable-libharfbuzz`, conjuncts break again, so check `ffmpeg -version`.

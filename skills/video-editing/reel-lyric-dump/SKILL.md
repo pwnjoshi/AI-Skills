@@ -1,6 +1,6 @@
 ---
 name: reel-lyric-dump
-description: Turn a folder of the user's own photos and clips plus a song into a beat-synced 9:16 "lyric photo-dump" reel - rapid 2-frame flash cuts on strong beats, held shots while lyrics are sung, lyrics popping word by word in mixed red/white serif and flickering bold type (Devanagari supported), black end card that flips colour on the beat. Can suggest currently trending Reels songs. Use when someone wants a trending-song montage, photo dump, travel/vlog recap or lyric-text reel from their own media.
+description: Turn a folder of the user's own photos and clips plus a song into a beat-synced 9:16 "lyric photo-dump" reel - rapid 2-frame flash cuts on strong beats, held shots while lyrics are sung, lyrics popping word by word in mixed red/white serif and flickering bold type (Devanagari supported), black end card that flips colour on the beat. Every cut lands on the beat (verified on the rendered file). Can suggest currently trending Reels songs. Use when someone wants a trending-song montage, photo dump, travel/vlog recap or lyric-text reel from their own media.
 ---
 
 # Lyric photo-dump reel
@@ -53,19 +53,29 @@ Look at `WORK/clips_sheet.jpg` and list the ids to exclude. **Always exclude:**
 - **Unusable shots:** sideways or broken images, and near-duplicates.
 - **Other people:** if a shot is mainly other people, ask the user whether those people are OK with being posted.
 
-## 4. Plan → preview → render
+## 4. Plan → preview → render → beat check
+**The core rule of this style: every clip change lands on the music.**
+- Cuts happen only on beats or even subdivisions of a beat. Beats are nudged onto the real drum hits.
+- A held shot starts and ends on a beat, never when a lyric word starts.
+- Flash bursts cut on every 1/8 beat (`--burst-div 4` for calmer).
+- Never hand-edit a segment time to anything that isn't on the plan's `grid`.
+
 ```
-python scripts/autoplan.py WORK --end-text "Kya?" --exclude 3,7,12
+python scripts/autoplan.py WORK --end-text "Kya?" [--end-at 10.1] --exclude 3,7,12
 python scripts/render.py WORK/plan.json --preview 0.4,1.5,3,5,7,9,10.5
 python scripts/render.py WORK/plan.json --mode trending --out WORK/out/v1   # v1_post.mp4 + v1_preview.mp4
 python scripts/render.py WORK/plan.json --mode licensed --out WORK/out/v1   # v1.mp4 with the song
+python scripts/beatcheck.py WORK/plan.json WORK/out/v1_preview.mp4 --clicks WORK/out/v1_clicks.mp4
 ```
-- **End card:** `--end-text` must be a word from the confirmed lyrics. Leave it out for no end card.
+- **Beat check:** `beatcheck.py` confirms every planned cut is on the beat grid and that the rendered video really cuts at that frame. It must print **`BEAT SYNC: PASS`** (all planned cuts on the grid, none missing). "Other big frame changes" are text pops, flicker and camera pans, not cuts. Add `--verbose` to list them. If it fails, fix the plan and re-render.
+- **Click track:** `--clicks` adds a click on every cut. Listen: the clicks must sit on the drums.
+- **End card:** `--end-text` must be a word from the confirmed lyrics. Leave it out for no end card. `--end-at` sets roughly when it starts; it snaps to a beat.
 - **Tuning:** edit `WORK/plan.json` to swap clips, move or restyle text, or change holds and bursts. See `references/plan-schema.md`.
 - **Preview first:** pick a time inside every lyric line and check the image before the full render, which takes about 1 minute per 10 s.
 
 ## 5. Done checklist
 Check all of these before handing over:
+- [ ] `beatcheck.py` prints `BEAT SYNC: PASS`, and the click video sounds on the beat.
 - [ ] Every word on screen was confirmed by the user, and it appears when it is sung (watch `_preview.mp4`).
 - [ ] No sensitive or private image appears in any frame, bursts included.
 - [ ] No text covers a face or sits outside the safe area (y 250–1500).

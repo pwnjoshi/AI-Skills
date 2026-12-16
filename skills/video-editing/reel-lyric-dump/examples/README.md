@@ -20,3 +20,13 @@ Tempo ≈ 130–134 BPM. Cuts land on beats, and bursts land on the strongest hi
 - **Footage:** 58 personal photos and 2 videos. Ids for an ID card, a password screen, documents, posters and collages were excluded.
 - **Plan:** 42 cuts (6 hold, 31 burst, 5 beat), 10 text cues, 27 clips.
 - **Render:** 11 s at 1080x1920, about 50 s on a laptop CPU. Produced `_post.mp4` (no music) and `_preview.mp4` (with the song).
+
+## Beat-sync test (after the grid planner)
+Version 1 cut wherever a lyric or a fixed 2-frame burst happened. Only 12 of 41 cuts were on a beat, with a median offset of 67 ms, and it looked off. The grid planner fixed this:
+
+| Footage | Planned cuts | On the beat grid | Found in render at the planned frame | Result |
+|---|---|---|---|---|
+| Photo dump (personal photos) | 27 | 27 | 27 | PASS |
+| Travel videos (99 clips, Kathmandu) | 44 (6 hold, 32 burst, 6 beat) | 44 | 44 | PASS |
+
+Tempo 129.2 BPM (464 ms per beat). Bursts split one beat into 8 pieces (58 ms each, about 2 frames).

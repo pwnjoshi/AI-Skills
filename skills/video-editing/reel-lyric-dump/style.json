@@ -16,11 +16,11 @@
     "serif_red":   {"font": "serif_italic", "size": 120, "color": "red"},
     "serif_white": {"font": "serif_italic", "size": 62, "color": "white"},
     "bold_red":    {"font": "bold_sans", "size": 150, "color": "red"},
-    "deva_white":  {"font": "devanagari", "size": 64, "color": "white"},
+    "deva_white":  {"font": "devanagari", "size": 92, "color": "white"},
     "end_bold":    {"font": "bold_sans", "size": 130, "color": "red"}
   },
   "pacing": {
-    "burst_frames": 2,
+    "burst_div": 8,
     "burst_percentile": 65,
     "hold_push_in": 0.06,
     "max_hold_s": 1.4,
