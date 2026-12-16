@@ -1,0 +1,78 @@
+{
+ "_about": "Reel1 (AWS re:Invent All Builders Welcome Grant) — 14 takes, 47.5 s. Every fact on screen is from the speech.",
+ "timeline": "timeline.json",
+ "base": "base.mov",
+ "voice": "voice.wav",
+ "music": {"path": "assets/music.wav", "start": 80},
+ "sfx": {"whoosh": "assets/sfx/whoosh.mp3",
+         "pop": "assets/sfx/pop.mp3",
+         "end": "assets/sfx/end.mp3"},
+ "chunks": [
+  {"small": "Most people pay", "big": "$2,000"},
+  {"small": "to walk in", "big": "here."},
+  {"small": "and I have walked in", "big": "twice,"},
+  {"big": "completely free."},
+  {"small": "Last year, I came here on"},
+  {"big": "All Builders|Welcome Grant.", "pill": true},
+  {"small": "This year, they brought me back as an", "big": "alumni advisor"},
+  {"small": "to mentor", "big": "those grantees."},
+  {"small": "The conference pass cost alone over", "big": "2,000 US dollars."},
+  {"small": "Also add", "big": "international flights"},
+  {"small": "and the cost of staying for", "big": "five days"},
+  {"small": "in a", "big": "Vegas hotel."},
+  {"small": "That's lakhs of rupees.", "hide": true},
+  {"small": "And you know what, applying costs you", "big": "exactly zero."},
+  {"small": "And hear what", "big": "nobody tells you.", "hide": true},
+  {"small": "It's not for the", "big": "seniors."},
+  {"small": "It's for", "big": "students."},
+  {"small": "It's for someone who are in the", "big": "first five years"},
+  {"small": "of their", "big": "career."},
+  {"small": "And the moment I land in", "big": "India,"},
+  {"small": "I'm hosting a", "big": "free live session"},
+  {"small": "how to write", "big": "the application"},
+  {"small": "and exactly what I wrote that got me", "big": "selected"},
+  {"small": "What are you", "big": "waiting for?"},
+  {"small": "The link is", "big": "in the bio."},
+  {"small": "So next year, let's catch up in", "big": "Las Vegas"},
+  {"small": "with me and make the", "big": "maximum"},
+  {"small": "out of this", "big": "re:Invent."}
+ ],
+ "scenes": [
+  {"kind": "head", "overlays": [
+    {"type": "card", "at": "0:3", "y": 300, "lines": [{"text": "re:Invent pass", "size": 32, "color": "light"}, {"text": "$2,000", "size": 92, "color": "lime"}]}]},
+  {"kind": "head", "overlays": [
+    {"type": "card", "theme": "lime", "check": true, "at": "2:3", "x": 390, "y": 290, "lines": [{"text": "2025", "size": 60}, {"text": "free", "size": 30, "color": "olive"}]},
+    {"type": "card", "theme": "lime", "check": true, "at": "2:5", "x": 690, "y": 290, "lines": [{"text": "2026", "size": 60}, {"text": "free", "size": 30, "color": "olive"}]}]},
+  {"kind": "paper", "type": "facecard"},
+  {"kind": "head", "overlays": [
+    {"type": "card", "at": "6:3", "x": 360, "y": 290, "lines": [{"text": "2025", "size": 34, "color": "muted"}, {"text": "Grantee", "size": 48}]},
+    {"type": "text", "text": "→", "at": "6:8", "x": 540, "y": 290},
+    {"type": "card", "theme": "lime", "at": "6:9", "x": 735, "y": 290, "lines": [{"text": "2026", "size": 34, "color": "olive"}, {"text": "Advisor", "size": 48}]}]},
+  {"kind": "paper", "type": "badge_counter", "prefix": "$", "value": 2000, "at": "8:6"},
+  {"kind": "paper", "type": "rows", "rows": [
+    {"icon": "✦", "text": "Conference pass", "right": "$2,000"},
+    {"icon": "✈", "text": "International flights", "right": "+", "at": "9:2"},
+    {"icon": "⌂", "text": "5 nights · Vegas hotel", "right": "+", "at": "10:6"}]},
+  {"kind": "paper", "type": "giant", "pre": {"text": "That's", "at": "12:0", "size": 52}, "word": {"text": "lakhs"}, "post": {"text": "of rupees.", "at": "12:2", "size": 78}},
+  {"kind": "head", "overlays": [
+    {"type": "card", "theme": "lime", "at": "13:7", "y": 300, "lines": [{"text": "₹0", "size": 110, "track": 0.04}, {"text": "to apply", "size": 34, "color": "olive"}]}]},
+  {"kind": "paper", "type": "giant", "pre": {"text": "And hear what", "at": "14:0"}, "word": {"text": "nobody", "at": "14:3", "size": 250}, "post": {"text": "tells you.", "at": "14:4", "size": 96},
+   "then": [{"at": "15:0-0.04", "kind": "paper", "type": "rows", "rows": [
+     {"mark": "x", "text": "Seniors", "strike": true, "at": "15:4"},
+     {"mark": "check", "text": "Students", "at": "16:2"},
+     {"mark": "check", "text": "First 5 years of career", "at": "17:7"}]}]},
+  {"kind": "paper", "type": "rows", "rows": [
+     {"mark": "x", "text": "Seniors", "strike": true, "at": "15:4"},
+     {"mark": "check", "text": "Students", "at": "16:2"},
+     {"mark": "check", "text": "First 5 years of career", "at": "17:7"}]},
+  {"kind": "head", "overlays": [
+    {"type": "live", "at": "20:3", "title": "Free live session", "sub": "right after I land in India", "sticker": "FREE"}]},
+  {"kind": "paper", "type": "document", "title": "AWS re:Invent", "subtitle": "All Builders Welcome Grant",
+   "type_from": "21:0", "type_to": "22:7", "highlight": {"at": "22:1", "line": 5}, "stamp": "SELECTED", "stamp_at": "22:8"},
+  {"kind": "head", "overlays": [
+    {"type": "card", "theme": "lime", "icon": "↗", "at": "24:3", "y": 290, "lines": [{"text": "Link in bio", "size": 56}]}]},
+  {"kind": "head", "overlays": [
+    {"type": "card", "at": "25:7", "y": 300, "lines": [{"text": "re:Invent · next year", "size": 32, "color": "muted"}, {"text": "Las Vegas", "size": 62, "color": "lime"}]}]}
+ ],
+ "end_card": {"pre": "See you in", "title": "Las Vegas.", "sub": "Free live session · link in bio"}
+}

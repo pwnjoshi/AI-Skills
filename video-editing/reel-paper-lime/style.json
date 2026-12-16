@@ -1,0 +1,28 @@
+{
+  "name": "paper-lime",
+  "size": [1080, 1920],
+  "fps": 30,
+  "colors": {
+    "lime": [226, 243, 36],
+    "ink": [20, 20, 20],
+    "paper": [239, 239, 234],
+    "faint_on_paper": [196, 196, 190],
+    "card_dark": [18, 18, 18],
+    "lime_grad": [[236, 250, 70], [200, 220, 20]],
+    "giant_grad": [[52, 54, 8], [226, 243, 36]]
+  },
+  "fonts": {"text": "C:/Windows/Fonts/arialbd.ttf", "symbols": "C:/Windows/Fonts/seguisym.ttf"},
+  "captions": {
+    "anchor_y": 1330, "small_size": 46, "big_size_head": 112, "big_size_paper": 104,
+    "max_width_small": 900, "max_width_big": 960, "tracking": 0.045,
+    "future_word_alpha_head": 95
+  },
+  "grade": {
+    "chain": "format=gbrpf32le,exposure=exposure=-0.55:black=0.01,curves=master='0/0 0.18/0.12 0.5/0.44 0.8/0.76 1/0.93',huesaturation=hue=0:saturation=0.35:intensity=-0.06:colors=b+c,colorbalance=rm=0.05:gm=0.0:bm=-0.04:rh=-0.02:bh=0.03,vibrance=intensity=0.18,colorcontrast=rc=0.04:by=0.06",
+    "note": "A_clean: tames blown-out outdoor phone footage. Swap for another chain if footage is dark/indoor."
+  },
+  "head": {"push_in": 0.045, "alt_framing_zoom": 1.07, "blur_in_s": 0.2, "blur_px": 26, "bottom_shade": 0.62},
+  "cut": {"pre_pad": 0.06, "post_pad": 0.08, "merge_gap": 0.12, "speed": 1.1, "fade_ms": 8},
+  "audio": {"voice_rms_dbfs": -16, "music_rms_dbfs": -31, "music_end_boost_db": 9, "whoosh_db": -30, "pop_db": -29, "end_db": -27, "lufs": -14,
+            "voice_chain": "highpass=f=75,afftdn=nf=-28,deesser=i=0.35,acompressor=threshold=-22dB:ratio=2.8:attack=8:release=140:makeup=2"}
+}
