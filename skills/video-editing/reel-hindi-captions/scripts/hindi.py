@@ -107,6 +107,11 @@ def wmask(t, size, face=FB): shape([(t, size, face)]); return MASK[(t, size, fac
 
 # ---------------------------------------------------------------- transcription (multilingual faster-whisper, cached)
 def transcribe(lang):
+    own = os.environ.get("REEL_WORDS_JSON")   # your own transcript instead of Whisper: {"words": [{"w","t0","t1"}]} or a list
+    if own:
+        d = json.load(open(own, encoding="utf-8")); w = [dict(x, w=nfc(x["w"])) for x in (d["words"] if isinstance(d, dict) else d)]
+        return {"language": lang or "hi", "prob": 1.0, "words": w,
+                "segments": [{"t0": w[0]["t0"], "t1": w[-1]["t1"], "text": " ".join(x["w"] for x in w)}] if w else []}
     cache = os.path.join(OUTD, f"words_ml_{lang or 'auto'}.json")
     key = {"src": os.path.abspath(voice), "size": os.path.getsize(voice), "mtime": round(os.path.getmtime(voice), 2), "lang": lang, "model": MODEL}
     if os.path.exists(cache):

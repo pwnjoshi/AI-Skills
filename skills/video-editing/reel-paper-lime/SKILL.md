@@ -5,6 +5,8 @@ description: Edit raw talking-head phone takes into a 9:16 Instagram/LinkedIn/Sh
 
 # paper-lime reel
 
+See `examples/preview.jpg` for the look (8 frames of a finished reel).
+
 Paths below are relative to this skill's folder. Use `python3` instead of `python` on macOS and Linux.
 All tunable values (colours, fonts, caption sizes, grade, cut padding, audio levels) live in `style.json`.
 
