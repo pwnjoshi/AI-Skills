@@ -61,7 +61,7 @@ if TIMING == "beats":
 else:
     spc = max(0.4, float(plan.get("seconds_per_clip", 2.0)))
     CUTS = [i * spc for i in range(len(clips) + 1)]
-CUTS = [c for c in CUTS if c < MAXS - 0.25] + [min(CUTS[-1], MAXS)]
+END = min(CUTS[-1], MAXS); CUTS = [c for c in CUTS if c < END - 0.25] + [END]   # never add the end cut twice
 if len(CUTS) < 2: raise SystemExit("length too short for one clip")
 DUR = CUTS[-1]; N = int(round(DUR * FPS)); NSEG = len(CUTS) - 1
 if NSEG < len(clips): print(f"note: only the first {NSEG} of {len(clips)} clips fit in {DUR:.1f}s")

@@ -53,7 +53,9 @@ Every skill renders a 1080x1920 (9:16) MP4 mixed to -14 LUFS, with a `--preview`
 
 **Needs:** Python 3.10+ and ffmpeg. Each skill's `scripts/setup.ps1` (Windows) or `scripts/setup.sh` (macOS/Linux) installs the Python packages, writes simple synthesised sound effects to `assets/sfx/` and checks that everything is ready. Fonts are looked up on Windows, macOS and Linux with fallbacks; put your own in `assets/fonts/` or set `FONT_DIR`.
 
-**Tested:** every skill was rendered end to end on Windows 11. macOS and Linux should work through the font fallbacks but are not tested yet.
+**Tested:** every skill was rendered end to end on Windows 11. `tools/smoke_test.py` runs every example plan in `--preview` mode on generated media; CI (`.github/workflows/smoke.yml`) runs it on Linux, macOS and Windows.
+
+**Own transcript:** set `REEL_WORDS_JSON` to a JSON file (`{"words": [{"w": "word", "t0": 1.2, "t1": 1.5}, ...]}`) and the speech-driven skills use it instead of running Whisper.
 
 **Reference reels are not in this repo.** The looks were studied from other creators' reels; only written look notes (`references/look-notes.md`) are published. If you keep your own reference stills, put them in a skill's `references/local/` folder (git-ignored); the skills tell the agent to look there.
 

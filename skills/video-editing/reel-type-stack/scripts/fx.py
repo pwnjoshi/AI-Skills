@@ -129,6 +129,11 @@ def join_numbers(words):
     return out
 
 def transcribe(audio, cache):
+    """Word timings [{"w", "t0", "t1"}] for `audio` (faster-whisper, cached in `cache`).
+    Set REEL_WORDS_JSON to a JSON file ({"words": [...]} or a plain list) to use your own transcript instead."""
+    own = os.environ.get("REEL_WORDS_JSON")
+    if own:
+        d = json.load(open(own, encoding="utf-8")); return join_numbers(d["words"] if isinstance(d, dict) else d)
     return join_numbers(_transcribe(audio, cache))
 def _transcribe(audio, cache):
     key = {"src": os.path.abspath(audio), "size": os.path.getsize(audio), "mtime": round(os.path.getmtime(audio), 2)}
@@ -190,8 +195,10 @@ class Mix:
 def beats(path, start, dur):
     import librosa
     y = load_audio(path, start, dur).mean(1)
+    if len(y) < SR: raise SystemExit(f"music: less than 1 s of audio from {start} s in {os.path.basename(path)} - check music.start against the song length")
     y = librosa.resample(y, orig_sr=SR, target_sr=22050)
     _, b = librosa.beat.beat_track(y=y, sr=22050, units="time")
+    if len(b) < 2: raise SystemExit(f"music: no clear beat found in {os.path.basename(path)} from {start} s - pick a song or start with a steady beat")
     return [float(x) for x in b]
 
 def sheet(frames, out, scale=3, labels=None):
