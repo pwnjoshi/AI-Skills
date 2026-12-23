@@ -1,0 +1,273 @@
+{
+ "fonts": {
+  "title": [
+   "seguibl.ttf",
+   "ariblk.ttf",
+   "Arial Black.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "ui": [
+   "segoeui.ttf",
+   "arial.ttf",
+   "Arial.ttf",
+   "DejaVuSans.ttf"
+  ],
+  "ui_bold": [
+   "seguisb.ttf",
+   "segoeuib.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "mono": [
+   "consolab.ttf",
+   "consola.ttf",
+   "Menlo.ttc",
+   "DejaVuSansMono-Bold.ttf",
+   "LiberationMono-Bold.ttf",
+   "DejaVuSansMono.ttf",
+   "LiberationMono-Regular.ttf"
+  ],
+  "mono_reg": [
+   "consola.ttf",
+   "Menlo.ttc",
+   "DejaVuSansMono.ttf",
+   "LiberationMono-Regular.ttf"
+  ]
+ },
+ "colors": {
+  "light_text": [
+   255,
+   255,
+   255
+  ],
+  "dark_text": [
+   18,
+   20,
+   26
+  ],
+  "chrome": [
+   236,
+   237,
+   241
+  ],
+  "address": [
+   255,
+   255,
+   255
+  ],
+  "address_text": [
+   96,
+   100,
+   110
+  ],
+  "dots": [
+   [
+    255,
+    95,
+    87
+   ],
+   [
+    254,
+    188,
+    46
+   ],
+   [
+    40,
+    200,
+    64
+   ]
+  ],
+  "bezel": [
+   16,
+   16,
+   20
+  ],
+  "term_chrome": [
+   32,
+   33,
+   38
+  ],
+  "term_text": [
+   170,
+   175,
+   185
+  ],
+  "pill_bg": [
+   255,
+   255,
+   255
+  ],
+  "pill_text": [
+   18,
+   20,
+   26
+  ],
+  "tag_bg": [
+   0,
+   0,
+   0
+  ]
+ },
+ "site": {
+  "bg_gradient": 0.22,
+  "bg_edge_dark": 0.3,
+  "grid_px": 64,
+  "grid_alpha": 0.07,
+  "title": {
+   "y": 150,
+   "max_size": 108,
+   "min_size": 60,
+   "max_width": 940,
+   "line_gap": 1.06,
+   "stagger": 0.12
+  },
+  "desktop": {
+   "x": 48,
+   "y": 560,
+   "w": 920,
+   "h": 660,
+   "bar": 64,
+   "radius": 24,
+   "address_w": 0.62,
+   "address_size": 26
+  },
+  "phone": {
+   "x": 664,
+   "y": 990,
+   "w": 368,
+   "h": 780,
+   "bezel": 14,
+   "radius": 58,
+   "island_w": 104,
+   "island_h": 30,
+   "crop_frac": 0.5,
+   "fallback": "fit"
+  },
+  "shadow": {
+   "blur": 28,
+   "dy": 30,
+   "alpha": 0.42
+  },
+  "float": {
+   "desktop_px": 7,
+   "phone_px": 12,
+   "hz": 0.22
+  },
+  "pills": {
+   "x": 56,
+   "y": 1300,
+   "size": 44,
+   "pad_x": 34,
+   "h": 88,
+   "gap": 22,
+   "first_at": 2.0,
+   "step": 0.45,
+   "min_size": 30,
+   "max_w": 580
+  },
+  "tag": {
+   "x": 56,
+   "y": 1700,
+   "size": 32,
+   "at": 3.0,
+   "min_size": 24,
+   "max_w": 580
+  },
+  "timing": {
+   "title_at": 0.15,
+   "desktop_at": 0.45,
+   "phone_at": 1.15,
+   "in_s": 0.7,
+   "scroll_start": 2.4,
+   "end_pause": 1.2,
+   "move_frac": 0.55,
+   "fade_out": 0.4
+  }
+ },
+ "launch": {
+  "bg_dark": 0.36,
+  "bg_sat": 0.7,
+  "bg_push": 0.06,
+  "vignette": 0.5,
+  "title": {
+   "x": 76,
+   "y": 230,
+   "max_size": 104,
+   "min_size": 56,
+   "max_width": 930,
+   "prompt": "> ",
+   "cps": 16,
+   "at": 0.3,
+   "blink_hz": 1.8,
+   "line_gap": 1.12
+  },
+  "card": {
+   "w": 860,
+   "h": 1000,
+   "bar": 58,
+   "radius": 22,
+   "cx": 560,
+   "cy": 1140,
+   "focal": 2100,
+   "in_at": 1.8,
+   "in_s": 0.8,
+   "rot_from": [
+    20,
+    -38,
+    -7
+   ],
+   "rot_to": [
+    6,
+    -10,
+    -2
+   ],
+   "settle_s": 6.0,
+   "scroll_px_s": 60,
+   "screen_fit": "fit",
+   "fill": [
+    24,
+    25,
+    30
+   ]
+  },
+  "shadow": {
+   "blur": 30,
+   "dx": 26,
+   "dy": 44,
+   "alpha": 0.55
+  },
+  "caption": {
+   "y": 1790,
+   "size": 38,
+   "h": 76,
+   "pad_x": 32,
+   "at_after_card": 0.9,
+   "min_size": 26,
+   "max_w": 960
+  },
+  "fade_out": 0.4
+ },
+ "sfx": {
+  "whoosh": "assets/sfx/whoosh.wav",
+  "pop": "assets/sfx/pop.wav",
+  "click": "assets/sfx/click.wav"
+ },
+ "sfx_db": {
+  "whoosh": -13,
+  "pop": -14,
+  "click": -22,
+  "type": -27
+ },
+ "lufs": -14,
+ "contrast": {
+  "light_lum": 0.6,
+  "dark_lum": 0.15,
+  "dark_accent": [
+   57,
+   217,
+   138
+  ]
+ }
+}

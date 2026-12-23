@@ -1,0 +1,259 @@
+{
+ "fonts": {
+  "hand": [
+   "Inkfree.ttf",
+   "segoepr.ttf",
+   "comic.ttf",
+   "Noteworthy.ttc",
+   "Bradley Hand Bold.ttf",
+   "Caveat-Regular.ttf",
+   "IndieFlower-Regular.ttf",
+   "ComicNeue-Regular.ttf"
+  ],
+  "hand_bold": [
+   "segoeprb.ttf",
+   "Inkfree.ttf",
+   "comicbd.ttf",
+   "Noteworthy.ttc",
+   "Caveat-Bold.ttf",
+   "ComicNeue-Bold.ttf"
+  ],
+  "light": [
+   "segoeuil.ttf",
+   "segoeui.ttf",
+   "Helvetica.ttc",
+   "DejaVuSans.ttf"
+  ],
+  "stamp": [
+   "bahnschrift.ttf",
+   "arialbd.ttf",
+   "DIN Condensed Bold.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSansCondensed-Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "film": [
+   "consolab.ttf",
+   "courbd.ttf",
+   "Menlo.ttc",
+   "Courier New Bold.ttf",
+   "DejaVuSansMono-Bold.ttf"
+  ]
+ },
+ "colors": {
+  "paper": [
+   239,
+   231,
+   215
+  ],
+  "paper_dark": [
+   214,
+   202,
+   180
+  ],
+  "fiber": [
+   190,
+   176,
+   150
+  ],
+  "ink": [
+   62,
+   50,
+   42
+  ],
+  "white": [
+   255,
+   255,
+   255
+  ],
+  "shadow": [
+   40,
+   28,
+   18
+  ],
+  "tape": [
+   236,
+   224,
+   190
+  ],
+  "rubber": [
+   196,
+   64,
+   52
+  ],
+  "film": [
+   255,
+   146,
+   48
+  ],
+  "border": [
+   255,
+   255,
+   255
+  ]
+ },
+ "grade": {
+  "sat": 0.9,
+  "contrast": 0.95,
+  "gain": 1.0,
+  "lift": 7,
+  "tint": [
+   255,
+   238,
+   214
+  ],
+  "glow": 0.14,
+  "glow_sigma": 9,
+  "vignette": 0.22,
+  "grain": 3,
+  "push": 0.045
+ },
+ "paper": {
+  "window_w": 980,
+  "window_aspect": 1.7778,
+  "window_y": 0.45,
+  "radius": 16,
+  "border": 12,
+  "shadow_blur": 22,
+  "shadow_alpha": 110,
+  "shadow_dy": 16,
+  "noise": 3,
+  "grain": 3,
+  "fibers": 260,
+  "vignette": 0.18
+ },
+ "caption": {
+  "paper": {
+   "font": "hand",
+   "size": 66,
+   "min": 40,
+   "color": "ink",
+   "y_gap": 70,
+   "x": 0.35,
+   "rot": -2.0,
+   "w": 540,
+   "shadow": false
+  },
+  "full": {
+   "font": "hand",
+   "size": 64,
+   "min": 40,
+   "color": "white",
+   "y": 0.74,
+   "x": 0.5,
+   "rot": -2.0,
+   "w": 900,
+   "shadow": true
+  },
+  "fade_s": 0.25,
+  "rise_px": 16,
+  "delay_s": 0.15
+ },
+ "title": {
+  "font": "hand_bold",
+  "size": 88,
+  "min": 52,
+  "y": 0.08,
+  "rot": -3.0,
+  "w": 900,
+  "color_paper": "ink",
+  "color_full": "white"
+ },
+ "sticker": {
+  "size": 390,
+  "border": 13,
+  "radius": 12,
+  "shadow_blur": 14,
+  "shadow_alpha": 120,
+  "shadow_dx": 6,
+  "shadow_dy": 14,
+  "pop_s": 0.5,
+  "back": 2.0,
+  "spin": 14,
+  "out_s": 0.22,
+  "tape": true,
+  "tape_w": 150,
+  "tape_h": 46,
+  "tape_alpha": 175,
+  "slots_paper": [
+   [
+    0.2,
+    0.25,
+    -7
+   ],
+   [
+    0.8,
+    0.255,
+    6
+   ],
+   [
+    0.77,
+    0.75,
+    -4
+   ],
+   [
+    0.23,
+    0.76,
+    5
+   ]
+  ],
+  "slots_full": [
+   [
+    0.24,
+    0.2,
+    -7
+   ],
+   [
+    0.76,
+    0.22,
+    6
+   ],
+   [
+    0.74,
+    0.58,
+    -4
+   ],
+   [
+    0.26,
+    0.56,
+    5
+   ]
+  ]
+ },
+ "stamp": {
+  "rubber": {
+   "size": 60,
+   "pad_x": 30,
+   "pad_y": 20,
+   "line": 5,
+   "gap": 7,
+   "rot": -8,
+   "alpha": 0.82,
+   "x": 0.25,
+   "y": 0.8
+  },
+  "film": {
+   "size": 54,
+   "x": 0.94,
+   "y": 0.9,
+   "glow": 6,
+   "anchor": "right"
+  },
+  "delay_s": 0.6,
+  "pop_s": 0.3
+ },
+ "anim": {
+  "end_fade_s": 0.35
+ },
+ "sfx": {
+  "pop": "assets/sfx/pop.wav",
+  "click": "assets/sfx/click.wav"
+ },
+ "sfx_db": {
+  "pop": -16,
+  "stamp": -14
+ },
+ "music_db": 0,
+ "clip_db": -16,
+ "lufs": -14
+}

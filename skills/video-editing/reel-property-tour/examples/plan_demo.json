@@ -1,0 +1,98 @@
+{
+ "footage_dir": "shots",
+ "out": "property_v1.mp4",
+ "music": {
+  "path": "music/your_licensed_track.mp3",
+  "start": 40
+ },
+ "max_seconds": 14,
+ "lead_beats": 0,
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "shot_01.mp4",
+   "ss": 0.5,
+   "beats": 4,
+   "push": 0.08,
+   "flash": false,
+   "title": {
+    "text": "LIVING ROOM",
+    "font": "bold",
+    "size": 150,
+    "color": "orange",
+    "track": 0.02,
+    "y": 0.42,
+    "scrim": 0.45,
+    "kicker": "south-facing",
+    "kicker_font": "serif_italic",
+    "kicker_size": 64,
+    "kicker_color": "white",
+    "kicker_pos": "below"
+   }
+  },
+  {
+   "type": "clip",
+   "src": "shot_02.mp4",
+   "ss": 10,
+   "beats": 4,
+   "push": 0.08,
+   "flash": false,
+   "sfx": "whoosh",
+   "title": {
+    "text": "KITCHEN",
+    "font": "bold",
+    "size": 150,
+    "color": "orange",
+    "track": 0.02,
+    "y": 0.42,
+    "scrim": 0.45,
+    "kicker": "open plan",
+    "kicker_font": "serif_italic",
+    "kicker_size": 64,
+    "kicker_color": "white",
+    "kicker_pos": "below"
+   }
+  },
+  {
+   "type": "clip",
+   "src": "shot_03.mp4",
+   "ss": 3,
+   "beats": 4,
+   "push": 0.08,
+   "flash": false,
+   "sfx": "whoosh",
+   "title": {
+    "text": "TERRACE",
+    "font": "bold",
+    "size": 150,
+    "color": "orange",
+    "track": 0.02,
+    "y": 0.42,
+    "scrim": 0.45,
+    "kicker": "top floor",
+    "kicker_font": "serif_italic",
+    "kicker_size": 64,
+    "kicker_color": "white",
+    "kicker_pos": "below"
+   }
+  },
+  {
+   "type": "card",
+   "beats": 4,
+   "flash": false,
+   "title": {
+    "text": "Place Name",
+    "font": "bold",
+    "size": 120,
+    "color": "orange",
+    "track": 0.04,
+    "y": 0.47,
+    "kicker": "your tagline",
+    "kicker_font": "serif_italic",
+    "kicker_size": 56,
+    "kicker_color": "white",
+    "kicker_pos": "below"
+   }
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "fonts": {
+  "num": [
+   "GOTHICB.TTF",
+   "bahnschrift.ttf",
+   "Century Gothic Bold.ttf",
+   "Futura.ttc",
+   "Montserrat-Bold.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "title": [
+   "GOTHIC.TTF",
+   "segoeui.ttf",
+   "Century Gothic.ttf",
+   "Montserrat-Regular.ttf",
+   "arial.ttf",
+   "Arial.ttf",
+   "DejaVuSans.ttf"
+  ],
+  "ui": [
+   "GOTHIC.TTF",
+   "segoeui.ttf",
+   "Century Gothic.ttf",
+   "Montserrat-Regular.ttf",
+   "arial.ttf",
+   "Arial.ttf",
+   "DejaVuSans.ttf"
+  ]
+ },
+ "colors": {
+  "light": [
+   234,
+   234,
+   232
+  ],
+  "dark": [
+   8,
+   8,
+   9
+  ],
+  "ink": [
+   14,
+   14,
+   14
+  ],
+  "light_text": [
+   240,
+   240,
+   238
+  ],
+  "green": [
+   118,
+   204,
+   36
+  ],
+  "mute": [
+   150,
+   150,
+   150
+  ]
+ },
+ "sfx": {
+  "click": "assets/sfx/click.wav",
+  "whoosh": "assets/sfx/whoosh.wav"
+ },
+ "sfx_db": -14,
+ "lufs": -14
+}

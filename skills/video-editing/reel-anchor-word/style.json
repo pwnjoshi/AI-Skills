@@ -1,0 +1,67 @@
+{
+ "fonts": {
+  "word": [
+   "seguibl.ttf",
+   "arialbd.ttf",
+   "Arial Black.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "giant": [
+   "impact.ttf",
+   "Anton-Regular.ttf",
+   "BebasNeue-Regular.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "mono": [
+   "consola.ttf",
+   "Menlo.ttc",
+   "DejaVuSansMono.ttf",
+   "LiberationMono-Regular.ttf",
+   "cour.ttf"
+  ]
+ },
+ "colors": {
+  "white": [
+   255,
+   255,
+   255
+  ],
+  "ink": [
+   16,
+   16,
+   16
+  ],
+  "orange": [
+   255,
+   84,
+   20
+  ],
+  "pink": [
+   245,
+   178,
+   200
+  ],
+  "cream": [
+   242,
+   232,
+   214
+  ],
+  "green_dk": [
+   18,
+   52,
+   38
+  ]
+ },
+ "word": {
+  "size": 150,
+  "y": 0.5
+ },
+ "sfx": {
+  "whoosh": "assets/sfx/whoosh.wav",
+  "pop": "assets/sfx/pop.wav",
+  "click": "assets/sfx/click.wav"
+ },
+ "sfx_db": -14,
+ "lufs": -14
+}

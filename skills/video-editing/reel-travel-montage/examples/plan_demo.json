@@ -1,0 +1,91 @@
+{
+ "footage_dir": "clips",
+ "music": {
+  "path": "music/your_licensed_track.mp3",
+  "start": 40
+ },
+ "max_seconds": 15,
+ "lead_beats": 0,
+ "out": "travel_v1.mp4",
+ "scenes": [
+  {
+   "type": "mask_title",
+   "text": "2026",
+   "src": "clip_01.mp4",
+   "ss": 4,
+   "beats": 8,
+   "size": 390,
+   "hold": 0.55,
+   "flash": false
+  },
+  {
+   "type": "clip",
+   "src": "clip_02.mp4",
+   "ss": 0.5,
+   "beats": 6,
+   "sfx": "whoosh",
+   "title": {
+    "text": "CITY NAME",
+    "font": "serif",
+    "size": 130,
+    "color": "gold",
+    "y": 0.36
+   }
+  },
+  {
+   "type": "split3",
+   "beats": 6,
+   "sfx": "whoosh",
+   "clips": [
+    {
+     "src": "clip_03.mp4",
+     "ss": 8
+    },
+    {
+     "src": "clip_04.mp4",
+     "ss": 3
+    },
+    {
+     "src": "clip_05.mp4",
+     "ss": 5
+    }
+   ]
+  },
+  {
+   "type": "clip",
+   "src": "clip_06.mp4",
+   "ss": 4,
+   "beats": 3,
+   "push": 0.1
+  },
+  {
+   "type": "clip",
+   "src": "clip_07.mp4",
+   "ss": 6,
+   "beats": 3,
+   "push": 0.1
+  },
+  {
+   "type": "clip",
+   "src": "clip_08.mp4",
+   "ss": 20,
+   "beats": 3,
+   "push": 0.1
+  },
+  {
+   "type": "end_title",
+   "src": "clip_09.mp4",
+   "ss": 10,
+   "beats": 5,
+   "sfx": "pop",
+   "title": {
+    "text": "2026",
+    "font": "serif",
+    "size": 210,
+    "color": "gold",
+    "y": 0.47,
+    "kicker": "THE YEAR IN FRAMES"
+   }
+  }
+ ]
+}

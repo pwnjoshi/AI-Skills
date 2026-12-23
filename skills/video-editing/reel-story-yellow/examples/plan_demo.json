@@ -1,0 +1,137 @@
+{
+ "video": "takes/talking_head_cut.mp4",
+ "audio": "takes/talking_head_cut.mp4",
+ "out": "story_v1.mp4",
+ "face": {
+  "cx": 0.5,
+  "cy": 0.46,
+  "h": 0.31
+ },
+ "keywords": [
+  "story",
+  "secret",
+  "character",
+  "conflict",
+  "wrong",
+  "payoff",
+  "love"
+ ],
+ "beats": [
+  {
+   "from": "every",
+   "zoom": [
+    1.0,
+    1.08
+   ],
+   "elements": [
+    {
+     "type": "speed_lines"
+    },
+    {
+     "type": "bubble",
+     "text": "TELLS A|STORY?",
+     "x": 0.7,
+     "y": 0.18,
+     "rot": 6,
+     "tail": "down-left",
+     "at": "tells"
+    }
+   ]
+  },
+  {
+   "from": "here",
+   "zoom": [
+    1.12,
+    1.18
+   ],
+   "captions": false,
+   "elements": [
+    {
+     "type": "zoom_blur"
+    },
+    {
+     "type": "curve_text",
+     "text": "here is the secret"
+    }
+   ]
+  },
+  {
+   "from": "first",
+   "layout": "panel",
+   "zoom": [
+    1.0,
+    1.05
+   ],
+   "elements": [
+    {
+     "type": "chapter",
+     "kicker": "First,",
+     "label": "The Character"
+    }
+   ]
+  },
+  {
+   "from": "next",
+   "grade": "dim",
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "elements": [
+    {
+     "type": "zoom_blur"
+    },
+    {
+     "type": "chapter",
+     "kicker": "Next,",
+     "label": "The Conflict"
+    },
+    {
+     "type": "speed_lines"
+    }
+   ]
+  },
+  {
+   "from": "lastly",
+   "zoom": [
+    1.05,
+    1.12
+   ],
+   "elements": [
+    {
+     "type": "chapter",
+     "kicker": "Lastly,",
+     "label": "The Payoff"
+    }
+   ]
+  },
+  {
+   "from": "comment",
+   "zoom": [
+    1.2,
+    1.05
+   ],
+   "elements": [
+    {
+     "type": "zoom_blur"
+    },
+    {
+     "type": "bubble",
+     "text": "COMMENT|“STORY”",
+     "x": 0.3,
+     "y": 0.2,
+     "rot": -5,
+     "tail": "down-right"
+    },
+    {
+     "type": "speed_lines"
+    }
+   ]
+  }
+ ],
+ "music": {
+  "path": "music/your_licensed_track.mp3",
+  "start": 0,
+  "db": -24
+ }
+}

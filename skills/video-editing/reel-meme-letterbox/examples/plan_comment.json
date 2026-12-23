@@ -1,0 +1,27 @@
+{
+  "out": "letterbox_comment_v1.mp4",
+  "seconds": 4.5,
+  "footage_dir": "clips",
+  "variant": "comment",
+  "band_aspect": "16:9",
+  "clip": {
+    "src": "arrival_sign.mov",
+    "ss": 7.0,
+    "cx": 0.5,
+    "cy": 0.05
+  },
+  "comment": {
+    "name": "sample",
+    "text": "what's the first thing you see after landing in Las Vegas?"
+  },
+  "bottom": "this sign",
+  "phase2": {
+    "at": 2.2,
+    "mode": "punch",
+    "zoom": 1.35,
+    "fx": 0.45,
+    "fy": 0.62,
+    "sfx": "pop"
+  },
+  "clip_audio": true
+}

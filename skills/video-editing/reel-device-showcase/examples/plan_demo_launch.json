@@ -1,0 +1,12 @@
+{
+ "mode": "launch",
+ "seconds": 10,
+ "color": "#39D98A",
+ "title": "demo build: placeholder page",
+ "address": "~/demo",
+ "screen": "assets/demo/page.png",
+ "clips": [{"src": "broll/clip_1.mov", "ss": 3}, {"src": "broll/clip_2.mov", "ss": 5}],
+ "pills": ["Placeholder page (demo)"],
+ "music": {"path": "music/your_licensed_track.mp3", "start": 30, "db": 0},
+ "out": "device_launch_v1.mp4"
+}

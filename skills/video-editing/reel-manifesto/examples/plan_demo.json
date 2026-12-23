@@ -1,0 +1,60 @@
+{
+  "footage_dir": "clips",
+  "music": {
+    "path": "music/your_licensed_track.mp3",
+    "start": 0
+  },
+  "out": "manifesto_v1.mp4",
+  "items": [
+    {
+      "type": "text",
+      "s": 2.2,
+      "text": "Every machine here started as a sketch.",
+      "emph": [
+        "sketch."
+      ]
+    },
+    {
+      "type": "shot",
+      "s": 2.0,
+      "src": "build_floor.mov",
+      "ss": 6,
+      "label": "build floor"
+    },
+    {
+      "type": "shot",
+      "s": 1.8,
+      "src": "led_wall.mov",
+      "ss": 4,
+      "label": "interactive wall",
+      "cx": 0.6
+    },
+    {
+      "type": "text",
+      "s": 2.2,
+      "text": "Someone asked what if, then kept going.",
+      "emph": [
+        "what",
+        "if,"
+      ]
+    },
+    {
+      "type": "shot",
+      "s": 2.0,
+      "src": "night_flight.mov",
+      "ss": 20,
+      "label": "in transit",
+      "text": "Keep building.",
+      "y": 0.72,
+      "emph": [
+        "building."
+      ]
+    },
+    {
+      "type": "text",
+      "s": 1.8,
+      "text": "2026",
+      "size": 64
+    }
+  ]
+}

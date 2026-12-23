@@ -1,0 +1,419 @@
+{
+ "fonts": {
+  "ui": [
+   "seguisb.ttf",
+   "segoeui.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf",
+   "arial.ttf",
+   "Arial.ttf",
+   "DejaVuSans.ttf"
+  ],
+  "ui_bold": [
+   "seguibl.ttf",
+   "seguisb.ttf",
+   "Arial Black.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf",
+   "arialbd.ttf"
+  ],
+  "mono": [
+   "consolab.ttf",
+   "consola.ttf",
+   "Menlo.ttc",
+   "DejaVuSansMono-Bold.ttf",
+   "LiberationMono-Bold.ttf",
+   "DejaVuSansMono.ttf",
+   "LiberationMono-Regular.ttf"
+  ]
+ },
+ "layout": {
+  "panel_x": 26,
+  "panel_y": 64,
+  "panel_w": 1028,
+  "panel_h": 676,
+  "radius": 26,
+  "border": 2,
+  "header_h": 64,
+  "ruler_h": 50,
+  "track_head_w": 118,
+  "track_h_max": 92,
+  "track_h_min": 62,
+  "track_gap": 6,
+  "min_tracks": 5,
+  "max_tracks": 6,
+  "footage_y": 776,
+  "footage_radius": 0,
+  "panel_shadow": 0.55,
+  "px_per_s": 160,
+  "playhead_at": 0.34
+ },
+ "text": {
+  "header_size": 30,
+  "timecode_size": 34,
+  "ruler_size": 21,
+  "track_size": 26,
+  "block_size": 24,
+  "sequence": "Sequence 01"
+ },
+ "motion": {
+  "pop_s": 0.24,
+  "pop_from": 0.55,
+  "flash_s": 0.45,
+  "push": 0.06,
+  "fade_out_s": 0.4,
+  "active_glow": 0.35
+ },
+ "grade": {
+  "contrast": 1.05,
+  "lift": -2,
+  "sat": 1.06,
+  "top_blur": 31,
+  "top_dim": 0.32
+ },
+ "themes": {
+  "teal": {
+   "bg": [
+    9,
+    22,
+    25
+   ],
+   "panel": [
+    14,
+    36,
+    40
+   ],
+   "header": [
+    10,
+    27,
+    30
+   ],
+   "border": [
+    52,
+    112,
+    116
+   ],
+   "lane": [
+    18,
+    44,
+    48
+   ],
+   "lane_alt": [
+    15,
+    39,
+    43
+   ],
+   "head": [
+    12,
+    31,
+    35
+   ],
+   "text": [
+    214,
+    240,
+    238
+   ],
+   "dim": [
+    120,
+    168,
+    170
+   ],
+   "accent": [
+    52,
+    214,
+    200
+   ],
+   "video": [
+    92,
+    102,
+    214
+   ],
+   "music": [
+    48,
+    176,
+    112
+   ],
+   "sfx": [
+    [
+     40,
+     198,
+     186
+    ],
+    [
+     240,
+     172,
+     64
+    ],
+    [
+     232,
+     96,
+     128
+    ],
+    [
+     140,
+     128,
+     244
+    ],
+    [
+     92,
+     192,
+     242
+    ],
+    [
+     214,
+     214,
+     90
+    ]
+   ]
+  },
+  "graphite": {
+   "bg": [
+    14,
+    14,
+    16
+   ],
+   "panel": [
+    30,
+    31,
+    35
+   ],
+   "header": [
+    22,
+    23,
+    26
+   ],
+   "border": [
+    70,
+    72,
+    80
+   ],
+   "lane": [
+    38,
+    39,
+    44
+   ],
+   "lane_alt": [
+    34,
+    35,
+    40
+   ],
+   "head": [
+    26,
+    27,
+    31
+   ],
+   "text": [
+    236,
+    236,
+    240
+   ],
+   "dim": [
+    150,
+    152,
+    160
+   ],
+   "accent": [
+    240,
+    240,
+    244
+   ],
+   "video": [
+    86,
+    110,
+    220
+   ],
+   "music": [
+    70,
+    170,
+    120
+   ],
+   "sfx": [
+    [
+     236,
+     140,
+     70
+    ],
+    [
+     90,
+     186,
+     236
+    ],
+    [
+     224,
+     92,
+     120
+    ],
+    [
+     150,
+     130,
+     240
+    ],
+    [
+     80,
+     200,
+     170
+    ],
+    [
+     220,
+     200,
+     90
+    ]
+   ]
+  },
+  "green": {
+   "bg": [
+    8,
+    20,
+    12
+   ],
+   "panel": [
+    16,
+    36,
+    22
+   ],
+   "header": [
+    11,
+    27,
+    16
+   ],
+   "border": [
+    56,
+    120,
+    74
+   ],
+   "lane": [
+    20,
+    44,
+    27
+   ],
+   "lane_alt": [
+    17,
+    39,
+    24
+   ],
+   "head": [
+    13,
+    31,
+    19
+   ],
+   "text": [
+    220,
+    244,
+    226
+   ],
+   "dim": [
+    128,
+    176,
+    140
+   ],
+   "accent": [
+    96,
+    226,
+    128
+   ],
+   "video": [
+    96,
+    110,
+    210
+   ],
+   "music": [
+    70,
+    196,
+    104
+   ],
+   "sfx": [
+    [
+     132,
+     222,
+     92
+    ],
+    [
+     44,
+     190,
+     150
+    ],
+    [
+     236,
+     200,
+     70
+    ],
+    [
+     96,
+     200,
+     230
+    ],
+    [
+     226,
+     120,
+     90
+    ],
+    [
+     176,
+     140,
+     236
+    ]
+   ]
+  }
+ },
+ "chrome": {
+  "dots": [
+   [
+    236,
+    92,
+    86
+   ],
+   [
+    232,
+    186,
+    70
+   ],
+   [
+    88,
+    196,
+    96
+   ]
+  ],
+  "dot_x": 24,
+  "dot_gap": 24,
+  "dot_r": 7,
+  "title_x": 102,
+  "title_gap": 22,
+  "title_right_pad": 60,
+  "fps_size_delta": -8,
+  "track_name_x": 34,
+  "badge": {
+   "w": 24,
+   "h": 20,
+   "right": 22,
+   "top": 14,
+   "radius": 5,
+   "font": 15
+  },
+  "ticks": [
+   16,
+   10,
+   6
+  ],
+  "min_block_w": 70,
+  "marker_s": 1.0,
+  "label_ink_threshold": 330
+ },
+ "display_names": {
+  "flash": "camera flash",
+  "magic": "magic dust"
+ },
+ "auto_short_s": 2.3,
+ "auto_first_s": 0.6,
+ "grid_start_s": 0.8,
+ "playhead": [
+  244,
+  62,
+  62
+ ],
+ "sfx_db": -3,
+ "music_db": -13,
+ "auto_gap_s": 1.6,
+ "peak_to_rms_db": 9,
+ "lufs": -14
+}

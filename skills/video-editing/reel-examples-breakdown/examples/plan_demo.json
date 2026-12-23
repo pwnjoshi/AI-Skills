@@ -1,0 +1,14 @@
+{
+  "look": "examples",
+  "title": "3 moments from my *re:Invent* trip",
+  "intro": {"video": "takes/talking_head_cut.mp4", "voice": "takes/talking_head_voice.wav", "seconds": 2.7},
+  "examples": [
+    {"src": "clips/clip_1.mov", "ss": 1.0, "label": "Night flight", "stat": ""},
+    {"src": "clips/clip_2.mov", "ss": 2.0, "label": "Robot arm demo", "stat": ""},
+    {"src": "clips/clip_3.mov", "ss": 2.0, "label": "Fountain show", "stat": "Las Vegas"}
+  ],
+  "seconds_per": 3.0,
+  "snap": true,
+  "music": {"path": "music/your_licensed_track.mp3", "start": 20},
+  "out": "examples_v1.mp4"
+}

@@ -1,0 +1,71 @@
+{
+ "fonts": {
+  "small": [
+   "seguisb.ttf",
+   "segoeui.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf",
+   "arial.ttf",
+   "Arial.ttf",
+   "DejaVuSans.ttf"
+  ],
+  "big": [
+   "seguibl.ttf",
+   "impact.ttf",
+   "Arial Black.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf",
+   "Impact.ttf",
+   "Anton-Regular.ttf"
+  ],
+  "chip": [
+   "seguisb.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ]
+ },
+ "colors": {
+  "yellow": [
+   255,
+   212,
+   0
+  ],
+  "grey": [
+   215,
+   215,
+   215
+  ],
+  "ink": [
+   18,
+   18,
+   18
+  ],
+  "paper": [
+   246,
+   245,
+   240
+  ]
+ },
+ "captions": {
+  "y": 1480,
+  "small_size": 52,
+  "big_size": 104,
+  "max_words": 4,
+  "stroke": 6,
+  "paper_y": 1740
+ },
+ "face": {
+  "cx": 0.5,
+  "cy": 0.46,
+  "h": 0.31
+ },
+ "blur_sigma": 18,
+ "sfx": {
+  "pop": "assets/sfx/pop.wav",
+  "whoosh": "assets/sfx/whoosh.wav"
+ },
+ "sfx_db": -13,
+ "lufs": -14
+}

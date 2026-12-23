@@ -1,0 +1,257 @@
+{
+ "fonts": {
+  "bold": [
+   "seguibl.ttf",
+   "segoeuib.ttf",
+   "Arial Black.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf",
+   "arialbd.ttf"
+  ],
+  "sans": [
+   "seguisb.ttf",
+   "segoeui.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf",
+   "arial.ttf",
+   "Arial.ttf",
+   "DejaVuSans.ttf"
+  ],
+  "serif_italic": [
+   "georgiaz.ttf",
+   "georgiai.ttf",
+   "Georgia Bold Italic.ttf",
+   "DejaVuSerif-BoldItalic.ttf",
+   "Georgia Italic.ttf",
+   "DejaVuSerif-Italic.ttf"
+  ],
+  "title_serif": [
+   "BOD_I.TTF",
+   "georgiai.ttf",
+   "Georgia Italic.ttf",
+   "DejaVuSerif-Italic.ttf"
+  ],
+  "fallback": [
+   "segoeuib.ttf",
+   "Nirmala.ttc#1",
+   "YuGothB.ttc",
+   "msyhbd.ttc",
+   "malgunbd.ttf",
+   "seguisym.ttf",
+   "NotoSansDevanagari-Bold.ttf",
+   "Kohinoor.ttc",
+   "NotoSansCJK-Bold.ttc",
+   "PingFang.ttc",
+   "DejaVuSans-Bold.ttf",
+   "Apple Symbols.ttf"
+  ]
+ },
+ "tones": {
+  "white": {
+   "bg": [
+    246,
+    245,
+    241
+   ],
+   "ink": [
+    20,
+    20,
+    22
+   ],
+   "muted": [
+    100,
+    100,
+    104
+   ],
+   "border": [
+    214,
+    212,
+    206
+   ],
+   "shadow": 0.2,
+   "noise": 3.0,
+   "blotch": 5.0,
+   "vignette": 14
+  },
+  "beige": {
+   "bg": [
+    232,
+    221,
+    201
+   ],
+   "ink": [
+    34,
+    28,
+    22
+   ],
+   "muted": [
+    100,
+    88,
+    72
+   ],
+   "border": [
+    204,
+    190,
+    166
+   ],
+   "shadow": 0.24,
+   "noise": 3.5,
+   "blotch": 7.0,
+   "vignette": 14
+  },
+  "dark": {
+   "bg": [
+    24,
+    24,
+    27
+   ],
+   "ink": [
+    244,
+    242,
+    236
+   ],
+   "muted": [
+    160,
+    160,
+    166
+   ],
+   "border": [
+    64,
+    64,
+    70
+   ],
+   "shadow": 0.55,
+   "noise": 3.0,
+   "blotch": 4.0,
+   "vignette": 10
+  }
+ },
+ "accents": {
+  "orange": [
+   240,
+   96,
+   40
+  ],
+  "blue": [
+   46,
+   110,
+   245
+  ],
+  "green": [
+   22,
+   160,
+   92
+  ],
+  "red": [
+   222,
+   50,
+   60
+  ],
+  "gold": [
+   212,
+   160,
+   50
+  ]
+ },
+ "side": {
+  "panel_w": 492,
+  "panel_h": 940,
+  "gap": 32,
+  "panel_y": 1095,
+  "no_cta_dy": 40,
+  "radius": 34,
+  "border": 3,
+  "shadow_blur": 26,
+  "shadow_dy": 18,
+  "header_y": 330,
+  "header_top": 110,
+  "header_clear": 18,
+  "header1_size": 112,
+  "header2_size": 98,
+  "header_min": 0.6,
+  "header_gap": 4,
+  "header_max_w": 0.9,
+  "header_in_s": 0.55,
+  "header_stagger": 0.15,
+  "header_drop": 30,
+  "label_gap": 34,
+  "label_a_size": 48,
+  "label_b_size": 56,
+  "label_min": 32,
+  "label_side_pad": 10,
+  "label_delay": 0.25,
+  "label_in_s": 0.45,
+  "label_nudge": 14,
+  "label_rise": 16,
+  "cta_y": 1730,
+  "cta_size": 52,
+  "cta_min": 34,
+  "cta_max_w": 0.86,
+  "cta_pad": [
+   54,
+   28
+  ],
+  "cta_pop_s": 0.45,
+  "cta_back": 2.2,
+  "slide_s": 0.65,
+  "stagger": 0.18,
+  "slide_from": 260,
+  "first_at": 0.25,
+  "pulse_s": 0.9,
+  "pulse_scale": 0.045,
+  "glow_px": 9,
+  "glow_gain": 2.2
+ },
+ "reveal": {
+  "label_y": 0.5,
+  "label_size": 46,
+  "label_min": 30,
+  "label_max_w": 0.8,
+  "label_track": 0.18,
+  "pill_alpha": 0.42,
+  "pill_pad": [
+   34,
+   18
+  ],
+  "label_in_s": 0.45,
+  "label_rise": 18,
+  "wipe_s": 0.55,
+  "wipe_slope": 0.35,
+  "wipe_soft": 30,
+  "wipe_edge_px": 7,
+  "wipe_edge_a": 0.85,
+  "flash_s": 0.35,
+  "push": 0.06,
+  "end_s": 2.0,
+  "end_in_s": 0.6,
+  "end_size": 128,
+  "end_min": 0.6,
+  "end_max_w": 0.86,
+  "end_dim": 0.42,
+  "end_glow": 12,
+  "end_rise": 30,
+  "end_grow": 0.03
+ },
+ "grade": {
+  "contrast": 1.05,
+  "sat": 1.06,
+  "lift": 0
+ },
+ "fade_frames": 9,
+ "sfx": {
+  "whoosh": "assets/sfx/whoosh.wav",
+  "pop": "assets/sfx/pop.wav",
+  "click": "assets/sfx/click.wav",
+  "flash": "assets/sfx/flash.wav"
+ },
+ "sfx_at": {
+  "whoosh": -0.1,
+  "pop": -0.03,
+  "click": 0.0,
+  "switch": -0.2,
+  "end_pop": 0.05
+ },
+ "sfx_db": -12,
+ "lufs": -14
+}

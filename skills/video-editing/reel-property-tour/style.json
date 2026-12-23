@@ -1,0 +1,102 @@
+{
+ "fonts": {
+  "serif": [
+   "georgiab.ttf",
+   "cambriab.ttf",
+   "Georgia Bold.ttf",
+   "DejaVuSerif-Bold.ttf",
+   "LiberationSerif-Bold.ttf"
+  ],
+  "serif_italic": [
+   "georgiaz.ttf",
+   "georgiai.ttf",
+   "Georgia Bold Italic.ttf",
+   "Georgia Italic.ttf",
+   "DejaVuSerif-BoldItalic.ttf",
+   "DejaVuSerif-Italic.ttf"
+  ],
+  "heavy": [
+   "impact.ttf",
+   "seguibl.ttf",
+   "Anton-Regular.ttf",
+   "BebasNeue-Regular.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "sans": [
+   "seguisb.ttf",
+   "segoeui.ttf",
+   "Arial.ttf",
+   "Helvetica.ttc",
+   "DejaVuSans.ttf"
+  ],
+  "bold": [
+   "seguibl.ttf",
+   "impact.ttf",
+   "ariblk.ttf",
+   "Arial Black.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ]
+ },
+ "colors": {
+  "gold": [
+   232,
+   196,
+   120
+  ],
+  "white": [
+   255,
+   255,
+   255
+  ],
+  "paper": [
+   242,
+   236,
+   224
+  ],
+  "dark": [
+   12,
+   12,
+   14
+  ],
+  "shadow": [
+   0,
+   0,
+   0
+  ],
+  "orange": [
+   255,
+   170,
+   60
+  ],
+  "ink": [
+   18,
+   18,
+   20
+  ]
+ },
+ "grade": {
+  "contrast": 1.04,
+  "lift": 0,
+  "warm": 1.02,
+  "sat": 1.06,
+  "vignette": 0.18,
+  "grain": 2
+ },
+ "split": {
+  "gap": 10,
+  "slide_s": 0.35,
+  "stagger": 0.12
+ },
+ "flash": {
+  "amount": 0.0,
+  "s": 0.12
+ },
+ "sfx": {
+  "whoosh": "assets/sfx/whoosh.wav",
+  "pop": "assets/sfx/pop.wav",
+  "click": "assets/sfx/click.wav"
+ },
+ "sfx_db": -12,
+ "lufs": -14
+}

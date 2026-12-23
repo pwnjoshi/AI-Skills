@@ -1,0 +1,165 @@
+{
+ "fonts": {
+  "big": [
+   "BOD_B.TTF",
+   "georgiab.ttf",
+   "Bodoni 72.ttc",
+   "Georgia Bold.ttf",
+   "DejaVuSerif-Bold.ttf",
+   "LiberationSerif-Bold.ttf"
+  ],
+  "small": [
+   "BOD_I.TTF",
+   "georgiai.ttf",
+   "Georgia Italic.ttf",
+   "DejaVuSerif-Italic.ttf",
+   "LiberationSerif-Italic.ttf"
+  ],
+  "sans": [
+   "framd.ttf",
+   "seguisb.ttf",
+   "Franklin Gothic Medium.ttf",
+   "Arial.ttf",
+   "Helvetica.ttc",
+   "DejaVuSans.ttf"
+  ],
+  "year": [
+   "BOD_B.TTF",
+   "georgiab.ttf",
+   "Bodoni 72.ttc",
+   "Georgia Bold.ttf",
+   "DejaVuSerif-Bold.ttf",
+   "LiberationSerif-Bold.ttf"
+  ]
+ },
+ "sizes": {
+  "big": 172,
+  "small": 80,
+  "sans": 58,
+  "year": 340
+ },
+ "tracking": {
+  "big": 0.0,
+  "small": 0.0,
+  "sans": 0.24,
+  "year": 0.02
+ },
+ "gap": {
+  "big": 8,
+  "small": 14,
+  "sans": 22,
+  "year": 0
+ },
+ "colors": {
+  "text": [
+   246,
+   242,
+   234
+  ],
+  "gold": [
+   222,
+   184,
+   112
+  ],
+  "shadow": [
+   0,
+   0,
+   0
+  ]
+ },
+ "shadow_alpha": 120,
+ "max_width": 0.86,
+ "block_cy": 0.47,
+ "max_block_h": 0.78,
+ "grade": {
+  "dim": 0.42,
+  "sat": 0.7,
+  "contrast": 1.05,
+  "warm": 1.03,
+  "vignette": 0.45,
+  "grain": 5,
+  "push": 0.07
+ },
+ "anim": {
+  "in_s": 0.55,
+  "rise": 46,
+  "blur": 9,
+  "scale_from": 1.05,
+  "layout_s": 0.5,
+  "out_s": 0.38,
+  "out_rise": 50,
+  "roll_s": 0.6,
+  "roll_stagger": 0.08,
+  "repeat_dim": 0.17,
+  "repeat_min": 0.22,
+  "end_fade_s": 0.5,
+  "clear_blur": 6,
+  "edge_fade": 0.06,
+  "end_dark_s": 0.4,
+  "end_dark": 0.6,
+  "odo_margin": 6,
+  "odo_soft": 14
+ },
+ "timing": {
+  "lead_beats": 2,
+  "beats_per_line": 2,
+  "clip_beats": 4,
+  "repeat_beats": 1,
+  "repeat_hold_beats": 2,
+  "end_beats": 5
+ },
+ "sfx": {
+  "line": "assets/sfx/click.wav",
+  "clear": "assets/sfx/whoosh.wav",
+  "roll": "assets/sfx/magic.wav",
+  "end": "assets/sfx/pop.wav"
+ },
+ "sfx_db": {
+  "line": -24,
+  "clear": -17,
+  "roll": -15,
+  "end": -15
+ },
+ "lufs": -14,
+ "fallback_fonts": {
+  "cjk": [
+   "msyh.ttc",
+   "YuGothM.ttc",
+   "PingFang.ttc",
+   "Hiragino Sans GB.ttc",
+   "NotoSansCJK-Regular.ttc"
+  ],
+  "hangul": [
+   "malgun.ttf",
+   "AppleSDGothicNeo.ttc",
+   "NotoSansCJK-Regular.ttc"
+  ],
+  "indic": [
+   "Nirmala.ttc",
+   "NotoSansDevanagari-Regular.ttf",
+   "Kohinoor.ttc",
+   "Devanagari Sangam MN.ttc"
+  ],
+  "other": [
+   "segoeui.ttf",
+   "seguisym.ttf",
+   "DejaVuSans.ttf"
+  ]
+ },
+ "shadow": {
+  "blur": 8,
+  "dy": 3,
+  "year_blur": 10,
+  "year_dy": 4
+ },
+ "fit": {
+  "pad": 24,
+  "min_size": 24,
+  "shrink": 0.93,
+  "wrap_below": 0.55,
+  "wrap_scale": 0.75,
+  "wrap_rows": 3,
+  "wrap_leading": 1.2,
+  "year_min": 60
+ }
+}

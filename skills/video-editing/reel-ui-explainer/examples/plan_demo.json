@@ -1,0 +1,13 @@
+{
+  "video": "takes/talking_head_cut.mp4",
+  "voice": "takes/talking_head_cut.mp4",
+  "seconds": 12,
+  "out": "ui_explainer_v1.mp4",
+  "accent": ["tools", "faster", "catalog", "plan", "file", "preview", "sheet", "save"],
+  "beats": [
+    {"at": "one", "type": "chip", "label": "Style catalog", "icon": "1", "dur": 1.6, "x": 0.5, "y": 0.2},
+    {"at": "two", "type": "paper", "title": "Plan file", "dur": 1.7},
+    {"at": "three", "type": "chip", "label": "Preview sheet", "icon": "3", "dur": 1.7, "x": 0.5, "y": 0.2, "rot": 3}
+  ],
+  "music": {"path": "music/your_licensed_track.mp3", "start": 40, "db": -22}
+}

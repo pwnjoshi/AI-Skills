@@ -1,0 +1,54 @@
+{
+  "footage_dir": "clips",
+  "music": {
+    "path": "music/your_licensed_track.mp3",
+    "start": 30
+  },
+  "out": "lyric_v1.mp4",
+  "items": [
+    {
+      "type": "shot",
+      "s": 2.0,
+      "src": "night_flight.mov",
+      "ss": 6,
+      "hud": false,
+      "title": "Late nights",
+      "title_size": 140
+    },
+    {
+      "type": "shot",
+      "s": 2.2,
+      "src": "build_floor.mov",
+      "ss": 6,
+      "hud": false,
+      "words": [
+        "one",
+        "more",
+        "test",
+        "run"
+      ]
+    },
+    {
+      "type": "shot",
+      "s": 2.2,
+      "src": "window_seat.mov",
+      "ss": 30,
+      "hud": false,
+      "words": [
+        "miles",
+        "away",
+        "from",
+        "home"
+      ]
+    },
+    {
+      "type": "shot",
+      "s": 2.4,
+      "src": "street.mov",
+      "ss": 1,
+      "hud": false,
+      "title": "still building",
+      "title_size": 130
+    }
+  ]
+}

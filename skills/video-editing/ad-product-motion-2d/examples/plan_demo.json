@@ -1,0 +1,281 @@
+{
+ "out": "product_v1.mp4",
+ "music": {
+  "path": "music/your_licensed_track.mp3",
+  "start": 0,
+  "db": -14
+ },
+ "scenes": [
+  {
+   "dur": 2.0,
+   "bg": "paper",
+   "elements": [
+    {
+     "type": "words",
+     "y": 0.42,
+     "size": 120,
+     "tokens": [
+      [
+       "Launch",
+       "bold",
+       "ink"
+      ],
+      [
+       "a",
+       "bold",
+       "ink"
+      ],
+      [
+       "drop",
+       "script",
+       "accent"
+      ]
+     ],
+     "t": 0.1,
+     "stagger": 0.22
+    },
+    {
+     "type": "words",
+     "y": 0.52,
+     "size": 72,
+     "tokens": [
+      [
+       "without",
+       "bold",
+       "ink"
+      ],
+      [
+       "stock?",
+       "script",
+       "accent"
+      ]
+     ],
+     "t": 0.9,
+     "stagger": 0.2
+    }
+   ]
+  },
+  {
+   "dur": 2.2,
+   "bg": "paper",
+   "whip": true,
+   "elements": [
+    {
+     "type": "number",
+     "value": 500,
+     "y": 0.36,
+     "size": 360,
+     "t": 0.0,
+     "count": 0.6
+    },
+    {
+     "type": "words",
+     "y": 0.5,
+     "size": 70,
+     "tokens": [
+      [
+       "units",
+       "script",
+       "accent"
+      ],
+      [
+       "minimum.",
+       "bold",
+       "ink"
+      ],
+      [
+       "Nope.",
+       "bold",
+       "accent2"
+      ]
+     ],
+     "t": 0.5,
+     "stagger": 0.25
+    },
+    {
+     "type": "product",
+     "img": "assets/demo/hoodie_cream.png",
+     "x": 0.22,
+     "y": 0.74,
+     "scale": 0.55,
+     "from": "left",
+     "rot": -8,
+     "t": 0.9
+    },
+    {
+     "type": "product",
+     "img": "assets/demo/hoodie_navy.png",
+     "x": 0.78,
+     "y": 0.74,
+     "scale": 0.55,
+     "from": "right",
+     "rot": 8,
+     "t": 1.05
+    }
+   ]
+  },
+  {
+   "dur": 2.4,
+   "bg": "paper",
+   "whip": true,
+   "elements": [
+    {
+     "type": "ui_card",
+     "title": "Pick a blank",
+     "chips": [
+      "T-shirts",
+      "Hoodies",
+      "Crews"
+     ],
+     "active": 1,
+     "x": 0.5,
+     "y": 0.2,
+     "w": 0.84,
+     "t": 0.0
+    },
+    {
+     "type": "carousel",
+     "imgs": [
+      "assets/demo/hoodie_cream.png",
+      "assets/demo/hoodie_grey.png",
+      "assets/demo/hoodie_black.png",
+      "assets/demo/hoodie_navy.png"
+     ],
+     "labels": [
+      "Cream",
+      "Grey",
+      "Black",
+      "Navy"
+     ],
+     "y": 0.54,
+     "scale": 0.42,
+     "pick": 2,
+     "t": 0.15,
+     "click_t": 1.5
+    }
+   ]
+  },
+  {
+   "dur": 2.4,
+   "bg": "dark",
+   "whip": true,
+   "elements": [
+    {
+     "type": "type_box",
+     "text": "Field Club",
+     "y": 0.36,
+     "size": 150,
+     "t": 0.1,
+     "cps": 9
+    },
+    {
+     "type": "swatches",
+     "title": "Thread colour",
+     "colors": [
+      "paper",
+      "accent",
+      "ink",
+      "accent2"
+     ],
+     "pick": 1,
+     "x": 0.5,
+     "y": 0.68,
+     "t": 1.1,
+     "click_t": 1.8
+    }
+   ]
+  },
+  {
+   "dur": 2.0,
+   "bg": "paper",
+   "whip": true,
+   "elements": [
+    {
+     "type": "photo_fan",
+     "imgs": [
+      "assets/demo/hoodie_black.png",
+      "assets/demo/hoodie_cream.png",
+      "assets/demo/hoodie_navy.png"
+     ],
+     "bgs": [
+      "accent",
+      "mute",
+      "accent2"
+     ],
+     "y": 0.45,
+     "t": 0.0
+    },
+    {
+     "type": "words",
+     "y": 0.8,
+     "size": 96,
+     "tokens": [
+      [
+       "Print",
+       "bold",
+       "ink"
+      ],
+      [
+       "on",
+       "bold",
+       "ink"
+      ],
+      [
+       "demand.",
+       "script",
+       "accent"
+      ]
+     ],
+     "t": 0.6,
+     "stagger": 0.2
+    }
+   ]
+  },
+  {
+   "dur": 1.6,
+   "bg": "paper",
+   "whip": true,
+   "elements": [
+    {
+     "type": "notify",
+     "title": "New order",
+     "sub": "Field Club hoodie · Black · M",
+     "img": "assets/demo/hoodie_black.png",
+     "y": 0.4,
+     "t": 0.05
+    },
+    {
+     "type": "notify",
+     "title": "New order",
+     "sub": "Field Club hoodie · Cream · L",
+     "img": "assets/demo/hoodie_cream.png",
+     "y": 0.52,
+     "t": 0.45
+    },
+    {
+     "type": "notify",
+     "title": "New order",
+     "sub": "Field Club hoodie · Navy · S",
+     "img": "assets/demo/hoodie_navy.png",
+     "y": 0.64,
+     "t": 0.85
+    }
+   ]
+  },
+  {
+   "dur": 2.4,
+   "bg": "paper",
+   "whip": true,
+   "elements": [
+    {
+     "type": "logo",
+     "text": "NORTHLOOP",
+     "tagline": "start with one.",
+     "y": 0.47,
+     "size": 150,
+     "t": 0.05
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+  "video": "takes/talking_head_cut.mp4",
+  "voice": "takes/talking_head_cut.mp4",
+  "seconds": 12.0,
+  "face": {
+    "cx": 0.42,
+    "cy": 0.4
+  },
+  "accent": [
+    "$2,000",
+    "twice",
+    "free",
+    "grant",
+    "alumni",
+    "advisor"
+  ],
+  "top_label": "Las Vegas Strip",
+  "bottom": [
+    {
+      "src": "clips/expo_wall.mov",
+      "ss": 2,
+      "label": "re:Invent 2026 expo"
+    },
+    {
+      "at": "walked",
+      "src": "clips/expo_floor.mov",
+      "ss": 3,
+      "label": "Expo floor"
+    },
+    {
+      "at": "last",
+      "src": "clips/fountains.mov",
+      "ss": 2,
+      "label": "Fountains, Las Vegas"
+    },
+    {
+      "at": "this",
+      "src": "clips/street.mov",
+      "ss": 0.5,
+      "label": "Las Vegas"
+    },
+    {
+      "at": "alumni",
+      "src": "clips/arcade.mov",
+      "ss": 4,
+      "label": "Las Vegas"
+    }
+  ],
+  "swaps": [
+    {
+      "at": "free",
+      "dur": 0.9,
+      "panel": "bottom"
+    },
+    {
+      "at": "grant",
+      "dur": 0.8,
+      "panel": "top"
+    }
+  ],
+  "music": {
+    "path": "music/your_licensed_track.mp3",
+    "start": 20,
+    "db": -23
+  },
+  "out": "splitcam_v1.mp4"
+}

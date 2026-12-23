@@ -1,0 +1,129 @@
+{
+ "name": "story-yellow",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "colors": {
+  "yellow": [
+   255,
+   214,
+   10
+  ],
+  "black": [
+   12,
+   12,
+   14
+  ],
+  "white": [
+   250,
+   250,
+   248
+  ],
+  "pill": [
+   28,
+   28,
+   32
+  ]
+ },
+ "fonts": {
+  "bold": [
+   "seguibl.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "hand": [
+   "Inkfree.ttf",
+   "segoepr.ttf",
+   "Caveat-Bold.ttf",
+   "PermanentMarker-Regular.ttf",
+   "Bradley Hand Bold.ttf",
+   "Noteworthy.ttc",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "comic": [
+   "bahnschrift.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSansCondensed-Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ]
+ },
+ "side_words": {
+  "enabled": true,
+  "x": 0.07,
+  "y": 0.6,
+  "max_words": 4,
+  "size": 64,
+  "key_size": 104,
+  "line_gap": -6,
+  "pop_s": 0.1,
+  "glow_px": 14
+ },
+ "bubble": {
+  "size": 66,
+  "pad": [
+   44,
+   30
+  ],
+  "outline": 7,
+  "pop_s": 0.18
+ },
+ "chapter": {
+  "kicker_size": 78,
+  "label_size": 66,
+  "y": 0.3,
+  "slide_s": 0.22
+ },
+ "speed_lines": {
+  "count": 26,
+  "len": [
+   60,
+   190
+  ],
+  "width": 7,
+  "speed": 900,
+  "alpha": 210
+ },
+ "zoom_blur": {
+  "dur": 0.22,
+  "strength": 0.22,
+  "steps": 7
+ },
+ "curve_text": {
+  "size": 66,
+  "radius": 0.4,
+  "start_deg": 155,
+  "span_deg": -130,
+  "char_s": 0.025
+ },
+ "panel": {
+  "bg": "yellow",
+  "dot_px": 18,
+  "scale": 0.8,
+  "rot": -3,
+  "border": 12
+ },
+ "grade": {
+  "contrast": 1.08,
+  "warmth": 10,
+  "dim": 0.55,
+  "grain": 4
+ },
+ "face": {
+  "cx": 0.5,
+  "cy": 0.46,
+  "h": 0.31
+ },
+ "audio": {
+  "lufs": -14,
+  "music": null,
+  "music_db": -24,
+  "whoosh": "assets/sfx/whoosh.wav",
+  "whoosh_db": -21,
+  "pop": "assets/sfx/pop.wav",
+  "pop_db": -23
+ }
+}

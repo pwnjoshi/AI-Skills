@@ -1,0 +1,60 @@
+{
+ "out": "fastdoc_v1.mp4",
+ "theme": "dark",
+ "music": {
+  "path": "music/your_licensed_track.mp3",
+  "start": 0
+ },
+ "beats_per_card": 2,
+ "cards": [
+  {
+   "type": "title",
+   "text": "FAST DOC",
+   "beats": 4
+  },
+  {
+   "type": "word",
+   "text": "this is a [fast] doc"
+  },
+  {
+   "type": "image",
+   "src": "photos/photo1.jpg",
+   "caption": "Frame 01",
+   "beats": 3
+  },
+  {
+   "type": "number",
+   "value": "62",
+   "label": "clips in one folder",
+   "beats": 3
+  },
+  {
+   "type": "word",
+   "text": "every card [cuts] on a beat"
+  },
+  {
+   "type": "image",
+   "src": "photos/photo2.jpg",
+   "caption": "Frame 02",
+   "beats": 3
+  },
+  {
+   "type": "article",
+   "src": "screenshots/your_page.png",
+   "caption": "Step two: mark the line",
+   "hl_y": 0.128,
+   "beats": 4
+  },
+  {
+   "type": "image",
+   "src": "photos/photo3.jpg",
+   "caption": "Frame 03",
+   "beats": 2
+  },
+  {
+   "type": "word",
+   "text": "made from [local] files",
+   "beats": 3
+  }
+ ]
+}

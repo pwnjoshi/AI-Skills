@@ -1,0 +1,13 @@
+{
+ "mode": "reveal",
+ "seconds": 8,
+ "a": {"src": "clips/clip_a.mov", "ss": 4},
+ "b": {"src": "clips/clip_b.mov", "ss": 3},
+ "label_a": "Clip A",
+ "label_b": "Clip B",
+ "switch_at": 3.5,
+ "transition": "wipe",
+ "end_title": "Two moments",
+ "music": {"path": "music/your_licensed_track.mp3", "start": 40},
+ "out": "compare_reveal_v1.mp4"
+}

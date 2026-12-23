@@ -1,0 +1,27 @@
+{
+  "out": "letterbox_selfie_v1.mp4",
+  "seconds": 6,
+  "footage_dir": "clips",
+  "variant": "meme",
+  "layout": "full",
+  "clip": {
+    "src": "led_wall.mov",
+    "ss": 4,
+    "cx": 0.5,
+    "cy": 0.5
+  },
+  "captions": [
+    {
+      "t0": 0,
+      "t1": 3,
+      "text": "trying the LED wall game"
+    },
+    {
+      "t0": 3,
+      "t1": 6,
+      "text": "re:Invent 2026, Las Vegas"
+    }
+  ],
+  "caption_style": "yellow_serif",
+  "clip_audio": true
+}

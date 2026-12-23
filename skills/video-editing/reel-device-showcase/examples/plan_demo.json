@@ -1,0 +1,13 @@
+{
+ "mode": "site",
+ "seconds": 12,
+ "color": "#2F5BEA",
+ "title": "Placeholder page, two mockups",
+ "address": "placeholder.local",
+ "desktop": "assets/demo/page.png",
+ "pills": ["DESKTOP + MOBILE", "Placeholder page"],
+ "tag": "Demo page (drawn placeholder)",
+ "scroll_moves": 3,
+ "music": {"path": "music/your_licensed_track.mp3", "start": 20, "db": 0},
+ "out": "device_site_v1.mp4"
+}

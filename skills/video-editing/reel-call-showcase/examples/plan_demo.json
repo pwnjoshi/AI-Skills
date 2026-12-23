@@ -1,0 +1,12 @@
+{
+  "voice": "takes/host_voice.wav",
+  "seconds": 10,
+  "out": "call_showcase_v1.mp4",
+  "accent": ["site", "preview", "done"],
+  "cams": [
+    {"src": "takes/host_cam.mp4", "name": "Host", "speaker": true},
+    {"src": "takes/host_cam.mp4", "name": "Guest (placeholder)", "mirror": true, "tint": [200, 225, 255]}
+  ],
+  "screen": {"src": "assets/demo/page.png", "url": "localhost:8766", "scroll": [[0, 0], [2.6, 0], [3.4, 0.3], [5.2, 0.3], [6.2, 0.62]]},
+  "music": {"path": "music/your_licensed_track.mp3", "start": 20, "db": -22}
+}

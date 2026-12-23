@@ -1,0 +1,101 @@
+{
+ "video": "takes/talking_head_cut.mp4",
+ "audio": "takes/talking_head_cut.mp4",
+ "out": "kinetic_v1.mp4",
+ "face": {
+  "cx": 0.5,
+  "cy": 0.46,
+  "h": 0.31
+ },
+ "beats": [
+  {
+   "from": "stop",
+   "layout": "full",
+   "treatment": "color",
+   "zoom": [
+    1.35,
+    1.05
+   ],
+   "flash": true,
+   "kinetic": {
+    "text": "STOP",
+    "style": "red_slab",
+    "rot": -7
+   }
+  },
+  {
+   "from": "most",
+   "layout": "panels3",
+   "treatment": "mono",
+   "kinetic": {
+    "text": "HOURS?",
+    "style": "white_slab",
+    "rot": 5
+   }
+  },
+  {
+   "from": "i",
+   "layout": "full",
+   "treatment": "redpop",
+   "zoom": [
+    1.0,
+    1.22
+   ],
+   "kinetic": {
+    "text": "10|SECONDS",
+    "style": "red_slab",
+    "rot": -4
+   }
+  },
+  {
+   "from": "bold",
+   "layout": "grid2x2",
+   "treatment": "duotone",
+   "flash": true,
+   "kinetic": {
+    "text": "BOLD",
+    "style": "outline",
+    "rot": 8
+   }
+  },
+  {
+   "from": "clean",
+   "layout": "full",
+   "treatment": "mono",
+   "zoom": [
+    1.5,
+    1.15
+   ],
+   "kinetic": {
+    "text": "CLEAN|CUTS",
+    "style": "black_slab",
+    "rot": -6
+   }
+  },
+  {
+   "from": "same",
+   "layout": "panels3",
+   "treatment": "color"
+  },
+  {
+   "from": "try",
+   "layout": "full",
+   "treatment": "color",
+   "zoom": [
+    1.2,
+    1.0
+   ],
+   "flash": true,
+   "kinetic": {
+    "text": "TRY|IT",
+    "style": "red_slab",
+    "rot": 4
+   }
+  }
+ ],
+ "music": {
+  "path": "music/your_licensed_track.mp3",
+  "start": 0,
+  "db": -22
+ }
+}

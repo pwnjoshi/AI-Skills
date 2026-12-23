@@ -1,0 +1,63 @@
+{
+ "out": "roadmap_v1.mp4",
+ "footage_dir": "clips",
+ "music": {
+  "path": "music/your_licensed_track.mp3",
+  "start": 40
+ },
+ "header": "A simple roadmap in 4 steps",
+ "steps": [
+  {
+   "title": "Pick one skill",
+   "sub": "Many options -> one focus"
+  },
+  {
+   "title": "Build something small",
+   "sub": "Idea -> working demo",
+   "image": "images/your_screenshot.png"
+  },
+  {
+   "title": "Share what you made",
+   "sub": "Post -> feedback"
+  },
+  {
+   "title": "Repeat and improve",
+   "sub": "Learn -> build -> share"
+  }
+ ],
+ "cta": "Comment ROADMAP",
+ "intro_beats": 3,
+ "beats_per_step": 6,
+ "outro_beats": 7,
+ "beats_per_clip": 3,
+ "clips": [
+  {
+   "src": "clip_01.mp4",
+   "ss": 0.5
+  },
+  {
+   "src": "clip_02.mp4",
+   "ss": 8
+  },
+  {
+   "src": "clip_03.mp4",
+   "ss": 3
+  },
+  {
+   "src": "clip_04.mp4",
+   "ss": 5
+  },
+  {
+   "src": "clip_05.mp4",
+   "ss": 6
+  },
+  {
+   "src": "clip_06.mp4",
+   "ss": 4
+  },
+  {
+   "src": "clip_07.mp4",
+   "ss": 10
+  }
+ ]
+}

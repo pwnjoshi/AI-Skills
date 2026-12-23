@@ -1,0 +1,131 @@
+{
+ "fonts": {
+  "tag": [
+   "seguibl.ttf",
+   "ariblk.ttf",
+   "Arial Black.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf",
+   "LiberationSans-Bold.ttf"
+  ],
+  "cap": [
+   "seguibl.ttf",
+   "ariblk.ttf",
+   "Arial Black.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf",
+   "LiberationSans-Bold.ttf"
+  ]
+ },
+ "colors": {
+  "divider": [
+   255,
+   255,
+   255
+  ],
+  "shadow": [
+   6,
+   6,
+   10
+  ],
+  "tag_bg": [
+   12,
+   12,
+   16
+  ],
+  "tag_text": [
+   255,
+   255,
+   255
+  ],
+  "tag_dot": [
+   255,
+   214,
+   10
+  ],
+  "cap_bg": [
+   12,
+   12,
+   16
+  ],
+  "cap": [
+   255,
+   255,
+   255
+  ],
+  "cap_key": [
+   255,
+   214,
+   10
+  ],
+  "flash": [
+   255,
+   255,
+   255
+  ]
+ },
+ "layout": {
+  "split": 0.5,
+  "divider": 6,
+  "divider_glow": 14,
+  "divider_alpha": 235
+ },
+ "top": {
+  "zoom": 1.0,
+  "grade": 1.0
+ },
+ "bottom": {
+  "zoom": 1.0,
+  "push": 0.04,
+  "cut_flash": 0.1,
+  "cut_flash_alpha": 0.22
+ },
+ "tags": {
+  "size": 30,
+  "pad": [
+   18,
+   10
+  ],
+  "margin": 34,
+  "top_y": 190,
+  "bottom_inset": 34,
+  "dot": 12,
+  "pop": 0.3,
+  "radius": 14,
+  "bg_alpha": 170
+ },
+ "captions": {
+  "size": 56,
+  "min_size": 40,
+  "max_w": 0.9,
+  "max_words": 4,
+  "pad": [
+   26,
+   14
+  ],
+  "radius": 22,
+  "bg_alpha": 225,
+  "key_scale": 1.08
+ },
+ "swap": {
+  "dur": 1.2,
+  "grow": 0.32,
+  "shrink": 0.3,
+  "cap_y": 1440
+ },
+ "sfx": {
+  "whoosh": "assets/sfx/whoosh.wav",
+  "click": "assets/sfx/click.wav"
+ },
+ "sfx_for": {
+  "swap": "whoosh",
+  "cut": "click"
+ },
+ "sfx_db": {
+  "whoosh": -19,
+  "click": -24
+ },
+ "lufs": -14
+}

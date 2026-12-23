@@ -1,0 +1,114 @@
+{
+ "name": "product-motion-2d",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "colors": {
+  "paper": [
+   246,
+   244,
+   239
+  ],
+  "ink": [
+   18,
+   18,
+   20
+  ],
+  "accent": [
+   238,
+   84,
+   28
+  ],
+  "accent2": [
+   214,
+   30,
+   36
+  ],
+  "dark": [
+   22,
+   22,
+   26
+  ],
+  "card": [
+   255,
+   255,
+   255
+  ],
+  "mute": [
+   140,
+   140,
+   146
+  ],
+  "orange_bg": [
+   226,
+   74,
+   30
+  ]
+ },
+ "fonts": {
+  "bold": [
+   "seguibl.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "script": [
+   "segoescb.ttf",
+   "Inkfree.ttf",
+   "Caveat-Bold.ttf",
+   "Pacifico-Regular.ttf",
+   "SnellRoundhand.ttc",
+   "Brush Script.ttf",
+   "DejaVuSerif-BoldItalic.ttf"
+  ],
+  "logo": [
+   "bahnschrift.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSansCondensed-Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "ui": [
+   "segoeui.ttf",
+   "arial.ttf",
+   "Arial.ttf",
+   "DejaVuSans.ttf"
+  ],
+  "ui_bold": [
+   "seguisb.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ]
+ },
+ "motion": {
+  "word_in_s": 0.18,
+  "word_rise_px": 40,
+  "product_in_s": 0.5,
+  "float_px": 10,
+  "scene_push": 0.035,
+  "whip_s": 0.12
+ },
+ "shadow": {
+  "blur": 26,
+  "offset": [
+   0,
+   30
+  ],
+  "alpha": 90
+ },
+ "audio": {
+  "lufs": -14,
+  "music": null,
+  "music_start": 0,
+  "music_db": -14,
+  "whoosh": "assets/sfx/whoosh.wav",
+  "whoosh_db": -22,
+  "pop": "assets/sfx/pop.wav",
+  "pop_db": -24,
+  "click": "assets/sfx/click.wav",
+  "click_db": -24
+ }
+}

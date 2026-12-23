@@ -3,6 +3,7 @@ import os, re, sys, json
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BAD_PATHS = re.compile(r'[A-Za-z]:[\\/]Users[\\/]|/home/[a-z]|/Users/[A-Za-z]')
 MEDIA = ('.mp4', '.mov', '.wav', '.mp3', '.m4a', '.aac', '.mkv', '.avi')
+IGNORED = {'assets', 'out', 'WORK', '_parts', '__pycache__', 'local'}   # git-ignored local folders (see .gitignore)
 problems = []; count = 0
 
 def frontmatter(text):
@@ -35,7 +36,7 @@ for cat in sorted(os.listdir(skills_dir)):
         elif 'use when' not in desc.lower(): problems.append(f'{where}: description should say when to use it ("Use when ...")')
         if len(text.splitlines()) > 500: problems.append(f'{where}: SKILL.md over 500 lines; move detail into references/')
         for dp, _, files in os.walk(sdir):
-            if '__pycache__' in dp: continue
+            if IGNORED & set(os.path.relpath(dp, sdir).replace('\\', '/').split('/')): continue
             for f in files:
                 fp = os.path.join(dp, f); rel = os.path.relpath(fp, ROOT).replace('\\', '/')
                 if f.lower().endswith(MEDIA): problems.append(f'{rel}: media file in repo')
