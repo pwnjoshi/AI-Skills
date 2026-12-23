@@ -83,11 +83,11 @@ python scripts/check.py WORK/out/<name>.mp4 8         # frame sheet + length + l
 - Exact timing is an estimate (about 0.5 s drift on long sections); pins fix it. No per-word karaoke: the caption shows whole and only the key word pops.
 - Auto transcription of real Hindi speech is not well tested; whisper `small` may write Urdu script, Latin or phonetic text. Prefer exact mode.
 - Fixed caption height, no face tracking. Only fonts with Devanagari glyphs work; emoji are dropped with a warning.
-- Tested end to end on Windows (Nirmala UI) with an 11.3 s English take and translated lines. macOS and Linux should work through the font list and the drawtext shaping, but have not been tested.
+- Tested end to end on Windows (Nirmala UI) with an 11.3 s English take and translated lines. CI also runs its preview on Linux (Noto Sans Devanagari) and macOS (Kohinoor, with Homebrew `ffmpeg-full`).
 
 ## Troubleshooting
 - **`... has no Devanagari glyphs` / `devanagari MISSING`:** install a Devanagari font (see Setup) or drop one into `assets/fonts/`.
-- **`ffmpeg drawtext failed` / `ffmpeg drawtext MISSING`:** use an ffmpeg build with libfreetype and libharfbuzz (most full builds have them). Shaped fonts are cached in `WORK/out/_shape/`.
+- **`ffmpeg drawtext failed` / `ffmpeg drawtext MISSING`:** use an ffmpeg build with libfreetype and libharfbuzz. On macOS, Homebrew's plain `ffmpeg` lacks them: `brew install ffmpeg-full` and put `$(brew --prefix ffmpeg-full)/bin` first in `PATH` (`scripts/setup.sh` does this). Ubuntu's `apt` ffmpeg and the Windows gyan.dev builds include them. Shaped fonts are cached in `WORK/out/_shape/`.
 - **`... is an English-only whisper model`:** set `whisper_model` to `small`, `medium` or `large-v3`.
 - **`warning: only N/M letters ... are Devanagari`:** auto mode heard Latin or Urdu; switch to exact mode with typed lines.
 - **`pinned times must increase ...` / `a pinned line starts after the end`:** fix the pin seconds. `sync 'segments' needs one line per whisper segment`: counts differ, `chars` is used instead.
