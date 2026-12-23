@@ -1,0 +1,195 @@
+{
+ "fonts": {
+  "cap": [
+   "seguibl.ttf",
+   "ariblk.ttf",
+   "Arial Black.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf",
+   "LiberationSans-Bold.ttf"
+  ],
+  "tag": [
+   "seguisb.ttf",
+   "Arial Bold.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf",
+   "LiberationSans-Bold.ttf"
+  ],
+  "pill": [
+   "seguibl.ttf",
+   "ariblk.ttf",
+   "Arial Black.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf",
+   "LiberationSans-Bold.ttf"
+  ]
+ },
+ "colors": {
+  "a": [
+   255,
+   214,
+   10
+  ],
+  "b": [
+   64,
+   220,
+   255
+  ],
+  "neutral": [
+   255,
+   255,
+   255
+  ],
+  "cap": [
+   255,
+   255,
+   255
+  ],
+  "cap_stroke": [
+   8,
+   8,
+   12
+  ],
+  "cap_shadow": [
+   0,
+   0,
+   0
+  ],
+  "tag_bg": [
+   14,
+   14,
+   18
+  ],
+  "tag_text": [
+   255,
+   255,
+   255
+  ],
+  "tag_dot_idle": [
+   120,
+   120,
+   130
+  ],
+  "pill_bg": [
+   16,
+   16,
+   20
+  ],
+  "pill_text": [
+   255,
+   255,
+   255
+  ],
+  "pill_edge": [
+   255,
+   255,
+   255
+  ],
+  "divider": [
+   10,
+   10,
+   14
+  ],
+  "divider_line": [
+   255,
+   255,
+   255
+  ],
+  "progress_track": [
+   255,
+   255,
+   255
+  ]
+ },
+ "layout": {
+  "split": 0.5,
+  "divider": 10,
+  "divider_line": 2,
+  "divider_line_alpha": 110,
+  "inactive_dim": 0.22
+ },
+ "glow": {
+  "border": 6,
+  "layers": 9,
+  "spread": 3,
+  "alpha": 230,
+  "fade": 0.18
+ },
+ "tags": {
+  "size": 30,
+  "pad": [
+   18,
+   9
+  ],
+  "margin": 34,
+  "top_y": 190,
+  "below_div": 40,
+  "full_y": 1250,
+  "dot": 13,
+  "radius": 16,
+  "bg_alpha": 190,
+  "ring": 3
+ },
+ "pill": {
+  "size": 28,
+  "pad": [
+   26,
+   12
+  ],
+  "radius": 30,
+  "bg_alpha": 240,
+  "edge_alpha": 90,
+  "top_y": 215,
+  "tracking": 2,
+  "max_w": 900
+ },
+ "captions": {
+  "size": 66,
+  "min_size": 46,
+  "max_w": 0.88,
+  "max_words": 4,
+  "min_words": 2,
+  "join_gap": 0.45,
+  "stroke": 6,
+  "a_above_div": 130,
+  "b_from_bottom": 390,
+  "full_y": 1400,
+  "pop": 0.12,
+  "pop_from": 0.9,
+  "line_gap": 1.12
+ },
+ "progress": {
+  "h": 8,
+  "track_alpha": 60
+ },
+ "turns": {
+  "lead": 0.07,
+  "min_shot": 0.8
+ },
+ "energy": {
+  "hop": 0.05,
+  "smooth": 0.25,
+  "floor_db": -50,
+  "floor_below_p95": 26,
+  "margin_db": 4,
+  "min_hold": 0.35,
+  "min_turn": 0.7
+ },
+ "auto": {
+  "punch_min": 4.0,
+  "delay": 0.9,
+  "end_before": 0.35,
+  "min_hold": 1.0,
+  "grow": 0.32,
+  "shrink": 0.3
+ },
+ "zoom": {
+  "stack": 1.0,
+  "full": 1.0,
+  "push": 0.03
+ },
+ "lufs": -14
+}

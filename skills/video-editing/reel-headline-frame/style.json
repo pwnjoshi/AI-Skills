@@ -1,0 +1,109 @@
+{
+ "fonts": {
+  "title": [
+   "seguibl.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf",
+   "impact.ttf",
+   "Impact.ttf",
+   "Anton-Regular.ttf"
+  ],
+  "cap": [
+   "seguibl.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "pill": [
+   "seguisb.ttf",
+   "segoeui.ttf",
+   "arial.ttf",
+   "Arial.ttf",
+   "DejaVuSans.ttf"
+  ],
+  "num": [
+   "seguibl.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "kicker": [
+   "seguisb.ttf",
+   "segoeui.ttf",
+   "arial.ttf",
+   "Arial.ttf",
+   "DejaVuSans.ttf"
+  ]
+ },
+ "colors": {
+  "bg": [
+   10,
+   10,
+   12
+  ],
+  "white": [
+   255,
+   255,
+   255
+  ],
+  "yellow": [
+   255,
+   214,
+   10
+  ],
+  "ink": [
+   16,
+   16,
+   16
+  ],
+  "grey": [
+   150,
+   150,
+   158
+  ],
+  "line": [
+   58,
+   58,
+   64
+  ]
+ },
+ "window": {
+  "x": 40,
+  "y": 560,
+  "w": 1000,
+  "h": 1000,
+  "r": 44,
+  "zoom": 1.0
+ },
+ "title": {
+  "y": 360,
+  "size": 84,
+  "max_lines": 2
+ },
+ "caption": {
+  "y": 1715,
+  "size": 72,
+  "max_words": 3
+ },
+ "pill": {
+  "h": 84,
+  "gap": 14,
+  "size": 42,
+  "inset": 34
+ },
+ "dur": {
+  "screen": 3.0,
+  "pill": 99
+ },
+ "sfx": {
+  "pop": "assets/sfx/pop.wav",
+  "whoosh": "assets/sfx/whoosh.wav"
+ },
+ "sfx_for": {
+  "pill": "pop",
+  "screen": "whoosh"
+ },
+ "sfx_db": -14,
+ "lufs": -14
+}

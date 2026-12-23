@@ -1,0 +1,173 @@
+{
+ "fonts": {
+  "stack": [
+   "impact.ttf",
+   "Impact.ttf",
+   "Anton-Regular.ttf",
+   "BebasNeue-Regular.ttf",
+   "FRAMDCN.TTF",
+   "seguibl.ttf"
+  ],
+  "cap": [
+   "seguibl.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ]
+ },
+ "colors": {
+  "red": [
+   235,
+   38,
+   46
+  ],
+  "blue": [
+   38,
+   84,
+   240
+  ],
+  "white": [
+   255,
+   255,
+   255
+  ],
+  "yellow": [
+   255,
+   212,
+   20
+  ],
+  "gold_side": [
+   150,
+   96,
+   8
+  ],
+  "shadow": [
+   8,
+   8,
+   14
+  ],
+  "strike": [
+   232,
+   26,
+   36
+  ],
+  "cap": [
+   255,
+   255,
+   255
+  ],
+  "cap_key": [
+   255,
+   212,
+   20
+  ]
+ },
+ "palette": [
+  "red",
+  "blue",
+  "white",
+  "yellow"
+ ],
+ "stack": {
+  "size": 250,
+  "number_size": 290,
+  "max_w": 1000,
+  "top": 160,
+  "face_gap": 0.24,
+  "min_band": 420,
+  "min_size": 90,
+  "max_lines": 5,
+  "gap": 16,
+  "extrude": 7,
+  "number_extrude": 14,
+  "stroke": 4,
+  "shadow_px": 14,
+  "shadow_alpha": 170,
+  "enter": 0.22,
+  "slide": 620,
+  "enter_rot": 9,
+  "rest_rot": 1.8,
+  "stagger": 0.14,
+  "hold": 1.5,
+  "exit": 0.18,
+  "sync_window": 14,
+  "top_dim": 0.42,
+  "dim_reach": 220,
+  "fade_in": 0.2
+ },
+ "number": {
+  "slam": 0.18,
+  "from_scale": 2.3,
+  "blur": 0.32,
+  "blur_zoom": 0.1,
+  "blur_samples": 5,
+  "repeat_blur": 0.0,
+  "flash": 0.12,
+  "flash_alpha": 0.55,
+  "ghosts": 3,
+  "ghost_scale": 0.16,
+  "ghost_alpha": 0.22,
+  "auto_digits": 3
+ },
+ "strike": {
+  "delay": 0.22,
+  "draw": 0.2,
+  "width": 0.17,
+  "shadow_off": [
+   5,
+   7
+  ],
+  "shadow_alpha": 150
+ },
+ "icon": {
+  "w": 310,
+  "dur": 1.8,
+  "x_gap": 0.05,
+  "y": 0.0,
+  "pop": 0.32,
+  "fade": 0.15,
+  "tilt": 8,
+  "bob_px": 6,
+  "bob_speed": 5,
+  "shadow_off": [
+   4,
+   10
+  ],
+  "shadow_blur": 10,
+  "shadow_alpha": 160
+ },
+ "punch": {
+  "zoom": 0.055,
+  "in": 0.14,
+  "number_kick": 0.05
+ },
+ "caption": {
+  "y": 1500,
+  "size": 66,
+  "min_size": 44,
+  "max_w": 0.88,
+  "max_words": 3,
+  "stroke": 6,
+  "glow_px": 8
+ },
+ "sfx": {
+  "pop": "assets/sfx/pop.wav",
+  "whoosh": "assets/sfx/whoosh.wav",
+  "flash": "assets/sfx/flash.wav",
+  "click": "assets/sfx/click.wav"
+ },
+ "sfx_for": {
+  "stack": "whoosh",
+  "line": "pop",
+  "number": "flash",
+  "strike": "click",
+  "icon": "pop"
+ },
+ "sfx_db": {
+  "whoosh": -17,
+  "pop": -21,
+  "flash": -15,
+  "click": -17
+ },
+ "lufs": -14
+}

@@ -1,0 +1,61 @@
+{
+ "footage_dir": "clips",
+ "style": "style_night.json",
+ "music": {
+  "path": "music/your_licensed_track.mp3",
+  "start": 30
+ },
+ "max_seconds": 9,
+ "lead_beats": 0,
+ "out": "travel_night_v1.mp4",
+ "scenes": [
+  {
+   "type": "clip",
+   "src": "clip_01.mp4",
+   "ss": 10,
+   "beats": 3,
+   "flash": false,
+   "push": 0.08
+  },
+  {
+   "type": "clip",
+   "src": "clip_02.mp4",
+   "ss": 0.5,
+   "beats": 3,
+   "sfx": "whoosh",
+   "title": {
+    "text": "AFTER DARK",
+    "font": "heavy",
+    "size": 120,
+    "color": "gold",
+    "y": 0.5,
+    "track": 0.18
+   }
+  },
+  {
+   "type": "clip",
+   "src": "clip_08.mp4",
+   "ss": 40,
+   "beats": 2
+  },
+  {
+   "type": "clip",
+   "src": "clip_09.mp4",
+   "ss": 20,
+   "beats": 2
+  },
+  {
+   "type": "end_title",
+   "src": "clip_01.mp4",
+   "ss": 25,
+   "beats": 4,
+   "title": {
+    "text": "2026",
+    "font": "heavy",
+    "size": 200,
+    "color": "gold",
+    "y": 0.5
+   }
+  }
+ ]
+}

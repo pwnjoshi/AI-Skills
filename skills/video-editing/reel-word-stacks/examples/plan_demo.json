@@ -1,0 +1,16 @@
+{
+  "video": "takes/talking_head_cut.mp4",
+  "voice": "takes/talking_head_cut.mp4",
+  "seconds": 15.0,
+  "face": {"cx": 0.42, "cy": 0.40, "h": 0.30},
+  "accent": ["$2,000", "twice", "free", "grant", "mentor"],
+  "stacks": [
+    {"at": "most", "nth": 1, "lines": ["MOST PEOPLE", "PAY", "$2,000"]},
+    {"at": "walked", "nth": 1, "lines": ["PAID x", "TWICE", "FREE"]},
+    {"at": "all", "nth": 1, "lines": ["ALL BUILDERS", "WELCOME", "GRANT"]},
+    {"at": "alumni", "nth": 1, "lines": ["ALUMNI", "ADVISOR", "MENTOR"]}
+  ],
+  "icons": [{"at": "pass", "nth": 1, "src": "takes/ticket.png", "dur": 1.2}],
+  "music": {"path": "music/your_licensed_track.mp3", "start": 20, "db": -22},
+  "out": "word_stacks_v1.mp4"
+}

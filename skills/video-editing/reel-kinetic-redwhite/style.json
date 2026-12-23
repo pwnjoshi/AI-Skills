@@ -1,0 +1,105 @@
+{
+ "name": "kinetic-redwhite",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": 30,
+ "colors": {
+  "red": [
+   228,
+   28,
+   38
+  ],
+  "white": [
+   250,
+   248,
+   244
+  ],
+  "black": [
+   14,
+   14,
+   16
+  ]
+ },
+ "fonts": {
+  "heavy": [
+   "impact.ttf",
+   "Impact.ttf",
+   "Anton-Regular.ttf",
+   "BebasNeue-Regular.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "caption": [
+   "seguibl.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ]
+ },
+ "kinetic": {
+  "size": 230,
+  "pop_in_s": 0.16,
+  "overshoot": 1.45,
+  "spin_in_deg": 14,
+  "stagger_s": 0.09,
+  "exit_s": 0.08,
+  "drift_scale_per_s": 0.04,
+  "slab_pad": [
+   34,
+   14
+  ],
+  "line_gap": 6,
+  "y": 0.2
+ },
+ "captions": {
+  "enabled": true,
+  "y": 0.8,
+  "size": 74,
+  "max_words": 3,
+  "active": "red",
+  "stroke": 7
+ },
+ "zoom": {
+  "punch_ease_s": 0.22,
+  "default": [
+   1.0,
+   1.06
+  ]
+ },
+ "panels": {
+  "gap": 14,
+  "slide_s": 0.14
+ },
+ "treatments": {
+  "mono_contrast": 1.35,
+  "redpop_hue_width": 8,
+  "duotone": [
+   "black",
+   "red",
+   "white"
+  ],
+  "grain": 5,
+  "redpop_min_sat": 120
+ },
+ "flash_s": 0.1,
+ "face": {
+  "_note": "Normalized face centre and height in the SOURCE frame; used for zoom centre and panel crops.",
+  "cx": 0.5,
+  "cy": 0.46,
+  "h": 0.31
+ },
+ "audio": {
+  "lufs": -14,
+  "voice_gain_db": 0,
+  "music": null,
+  "music_start": 0,
+  "music_db": -22,
+  "whoosh": "assets/sfx/whoosh.wav",
+  "whoosh_db": -20,
+  "pop": "assets/sfx/pop.wav",
+  "pop_db": -22
+ }
+}

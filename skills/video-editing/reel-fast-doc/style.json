@@ -1,0 +1,200 @@
+{
+ "fonts": {
+  "bold": [
+   "seguibl.ttf",
+   "ariblk.ttf",
+   "Arial Black.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "number": [
+   "seguibl.ttf",
+   "impact.ttf",
+   "ariblk.ttf",
+   "Arial Black.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "chrome": [
+   "ariblk.ttf",
+   "impact.ttf",
+   "Arial Black.ttf",
+   "Impact.ttf",
+   "Anton-Regular.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "label": [
+   "seguisb.ttf",
+   "segoeui.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "caption": [
+   "seguibl.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ]
+ },
+ "themes": {
+  "dark": {
+   "bg": [
+    8,
+    8,
+    9
+   ],
+   "ink": [
+    246,
+    246,
+    244
+   ],
+   "hl_ink": [
+    10,
+    10,
+    10
+   ],
+   "label": [
+    225,
+    225,
+    220
+   ]
+  },
+  "light": {
+   "bg": [
+    244,
+    242,
+    237
+   ],
+   "ink": [
+    14,
+    14,
+    14
+   ],
+   "hl_ink": [
+    10,
+    10,
+    10
+   ],
+   "label": [
+    90,
+    90,
+    88
+   ]
+  }
+ },
+ "highlight": [
+  255,
+  214,
+  0
+ ],
+ "word": {
+  "size": 150,
+  "min_size": 70,
+  "max_lines": 4,
+  "width": 0.86,
+  "line_h": 1.12,
+  "stagger": 0.06,
+  "hl_delay": 0.08,
+  "hl_wipe": 0.22,
+  "hl_pad": 14
+ },
+ "number": {
+  "size": 430,
+  "width": 0.88,
+  "y": 0.44,
+  "impact": 0.16,
+  "from_scale": 1.45,
+  "shake_px": 18,
+  "shake_s": 0.3,
+  "flash": 0.55,
+  "label_size": 72,
+  "label_min": 44,
+  "label_lines": 3,
+  "label_gap": 40,
+  "rule_w": 180,
+  "rule_h": 10
+ },
+ "image": {
+  "push": 0.08,
+  "contrast": 1.3,
+  "grain": 16,
+  "glitch_s": 0.22,
+  "glitch_px": 44,
+  "vignette": 0.45
+ },
+ "article": {
+  "card_w": 880,
+  "pad": 20,
+  "aspect": 1.22,
+  "radius": 30,
+  "tilt": -2.5,
+  "push": 0.04,
+  "hl_y": 0.5,
+  "hl_h": 0.075,
+  "min_h": 160,
+  "hl_start": 0.35,
+  "hl_wipe": 0.35,
+  "shadow_a": 170,
+  "shadow_blur": 36,
+  "shadow_dy": 34,
+  "bg": [
+   20,
+   20,
+   22
+  ],
+  "bg_texture": 0.16
+ },
+ "caption": {
+  "size": 54,
+  "y": 0.84,
+  "width": 0.84,
+  "pad": 22,
+  "box": [
+   0,
+   0,
+   0
+  ],
+  "box_a": 0.82,
+  "ink": [
+   255,
+   255,
+   255
+  ],
+  "bar": 10
+ },
+ "title": {
+  "size": 200,
+  "width": 0.9,
+  "y": 0.46,
+  "sweep_start": 0.25,
+  "sweep_s": 0.7,
+  "stroke": 5
+ },
+ "cut": {
+  "flash": [
+   0.85,
+   0.3
+  ],
+  "glitch_frames": 2
+ },
+ "grain": 5,
+ "sfx": {
+  "word": "assets/sfx/click.wav",
+  "number": "assets/sfx/flash.wav",
+  "image": "assets/sfx/whoosh.wav",
+  "article": "assets/sfx/whoosh.wav",
+  "title": "assets/sfx/magic.wav"
+ },
+ "sfx_db": {
+  "word": -14,
+  "number": -11,
+  "image": -14,
+  "article": -13,
+  "title": -16
+ },
+ "music_db": 0,
+ "lufs": -14
+}

@@ -1,0 +1,19 @@
+{
+ "screen": {"src": "assets/demo/page.png", "tag": "Sample page screenshot, scrolled", "scroll": [[0, 0], [8.7, 0], [9.9, 0.25]]},
+ "voice": "takes/voice.wav",
+ "seconds": 12.0,
+ "accent": ["$2,000", "twice", "free", "grant", "alumni", "advisor"],
+ "face": {"src": "takes/talking_head_cut.mp4", "cx": 0.42, "cy": 0.4, "h": 0.3, "side": "right"},
+ "steps": [
+  {"t": 0.3, "text": "Read the page title"},
+  {"at": "last", "text": "Open a style card"},
+  {"at": "back", "text": "Scroll to the next card"}
+ ],
+ "callouts": [
+  {"at": "walk", "box": [40, 150, 1120, 300], "label": "Page title", "zoom": false, "dur": 2.6},
+  {"at": "builders", "box": [60, 600, 520, 840], "label": "Kinetic style card", "zoom": true, "dur": 2.4},
+  {"at": "alumni", "box": [620, 1500, 520, 840], "label": "Travel style card", "zoom": true, "dur": 1.6}
+ ],
+ "music": {"path": "music/your_licensed_track.mp3", "start": 20, "db": -24},
+ "out": "callouts_v1.mp4"
+}

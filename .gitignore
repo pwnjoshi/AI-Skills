@@ -11,3 +11,7 @@ _parts/
 WORK/
 assets/
 .env
+
+# renders, generated sound effects, local-only reference material
+out/
+**/references/local/

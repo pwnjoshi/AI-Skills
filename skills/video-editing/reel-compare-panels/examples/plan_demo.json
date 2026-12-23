@@ -1,0 +1,16 @@
+{
+ "mode": "side",
+ "seconds": 10,
+ "tone": "beige",
+ "accent": "orange",
+ "a": {"src": "clips/clip_a.mov", "ss": 4},
+ "b": {"src": "clips/clip_b.mov", "ss": 6},
+ "header": ["Two clips.", "side by side"],
+ "label_a": "Clip A",
+ "label_b": "Clip B",
+ "highlight_at": 4.5,
+ "cta": "Which one?",
+ "cta_at": 6.5,
+ "music": {"path": "music/your_licensed_track.mp3", "start": 30},
+ "out": "compare_v1.mp4"
+}

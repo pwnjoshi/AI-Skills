@@ -1,0 +1,21 @@
+{
+  "footage_dir": "clips",
+  "word": "build",
+  "music": {"path": "music/your_licensed_track.mp3", "start": 40},
+  "max_seconds": 13,
+  "out": "anchor_v1.mp4",
+  "segments": [
+    {"src": "clip_01.mp4", "ss": 6, "beats": 2, "treat": "color"},
+    {"src": "clip_02.mp4", "ss": 4, "beats": 2, "treat": "orange", "sfx": "click"},
+    {"src": "clip_03.mp4", "ss": 1, "beats": 2, "treat": "green", "select": true},
+    {"src": "clip_04.mp4", "ss": 8, "beats": 2, "treat": "mono", "fx": "giant", "sfx": "whoosh"},
+    {"src": "clip_05.mp4", "ss": 5, "beats": 2, "treat": "pink"},
+    {"fx": "wall", "beats": 2, "sfx": "click"},
+    {"src": "clip_06.mp4", "ss": 10, "beats": 2, "treat": "orange", "fx": "echo"},
+    {"fx": "grid", "beats": 2, "clips": [{"src": "clip_01.mp4", "ss": 2}, {"src": "clip_02.mp4", "ss": 8}, {"src": "clip_07.mp4", "ss": 3}, {"src": "clip_08.mp4", "ss": 0.5}]},
+    {"src": "clip_09.mp4", "ss": 4, "beats": 2, "treat": "redmono"},
+    {"fx": "ring", "beats": 3, "sfx": "whoosh"},
+    {"src": "clip_10.mp4", "ss": 20, "beats": 2, "treat": "green"}
+  ],
+  "end_card": {"above": ["what will", "you"], "below": ["today?"], "beats": 8}
+}

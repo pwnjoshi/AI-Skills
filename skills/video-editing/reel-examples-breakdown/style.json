@@ -1,0 +1,159 @@
+{
+ "fonts": {
+  "title": [
+   "seguibl.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "pill": [
+   "seguibl.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "num": [
+   "seguibl.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "stat": [
+   "seguisb.ttf",
+   "segoeui.ttf",
+   "arial.ttf",
+   "Arial.ttf",
+   "DejaVuSans.ttf"
+  ],
+  "cap_bold": [
+   "seguibl.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ]
+ },
+ "colors": {
+  "white": [
+   255,
+   255,
+   255
+  ],
+  "shadow": [
+   6,
+   4,
+   2
+  ],
+  "yellow": [
+   255,
+   214,
+   10
+  ],
+  "ink": [
+   14,
+   14,
+   14
+  ],
+  "bg": [
+   11,
+   11,
+   13
+  ],
+  "line": [
+   58,
+   58,
+   64
+  ],
+  "grey": [
+   150,
+   150,
+   158
+  ],
+  "stat_bg": [
+   0,
+   0,
+   0
+  ],
+  "dot": [
+   70,
+   70,
+   76
+  ]
+ },
+ "examples": {
+  "window": {
+   "x": 70,
+   "y": 485,
+   "w": 940,
+   "h": 1100,
+   "r": 40,
+   "border": 3
+  },
+  "title": {
+   "y": 290,
+   "size": 86,
+   "max_lines": 2,
+   "max_w": 960
+  },
+  "pill": {
+   "h": 92,
+   "size": 46,
+   "num_size": 48,
+   "x": 34,
+   "open": 0.26,
+   "pop": 0.3,
+   "max_w": 860
+  },
+  "stat": {
+   "size": 34,
+   "h": 62,
+   "delay": 0.45,
+   "fade": 0.2,
+   "x": 28,
+   "y_from_bottom": 34
+  },
+  "dots": {
+   "y": 1635,
+   "r": 9,
+   "gap": 30
+  },
+  "cut": {
+   "zoom_from": 1.07,
+   "zoom_t": 0.3,
+   "flash": 0.18,
+   "flash_t": 0.12,
+   "push": 0.04
+  },
+  "intro": {
+   "shrink": 0.4,
+   "top_dim": 0.5,
+   "dim_reach": 640
+  },
+  "caption": {
+   "y": 1545,
+   "size": 62,
+   "max_words": 3,
+   "max_w": 0.88,
+   "stroke": 5,
+   "glow_px": 8
+  },
+  "seconds": 3.0,
+  "snap": 0.35,
+  "min_seconds": 1.2,
+  "music_db": -8,
+  "music_under_db": -22
+ },
+ "sfx": {
+  "whoosh": "assets/sfx/whoosh.wav",
+  "click": "assets/sfx/click.wav"
+ },
+ "sfx_for": {
+  "cut": "whoosh",
+  "pill": "click",
+  "intro_out": "whoosh"
+ },
+ "sfx_db": {
+  "whoosh": -19,
+  "click": -19
+ },
+ "lufs": -14
+}

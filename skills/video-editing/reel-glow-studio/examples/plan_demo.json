@@ -1,0 +1,16 @@
+{
+  "look": "glow",
+  "video": "takes/talking_head_cut.mp4",
+  "voice": "takes/talking_head_voice.wav",
+  "face": {"cx": 0.42, "cy": 0.40, "h": 0.30},
+  "accent": ["free", "grant", "advisor"],
+  "events": [
+    {"type": "curve", "at": "walked", "text": "walked in twice, for free"},
+    {"type": "panel", "at": "grant", "text": "GRANT"},
+    {"type": "panel", "at": "advisor", "text": "ADVISOR"}
+  ],
+  "end_word": "re:Invent",
+  "end_line": "walked in twice, completely free",
+  "music": {"path": "music/your_licensed_track.mp3", "start": 0, "db": -22},
+  "out": "glow_v1.mp4"
+}

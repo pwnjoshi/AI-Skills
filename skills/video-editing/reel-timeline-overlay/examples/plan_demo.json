@@ -1,0 +1,22 @@
+{
+ "out": "timeline_v1.mp4",
+ "seconds": 12,
+ "theme": "teal",
+ "sequence": "Sequence 01",
+ "clips": [
+  {"src": "broll/clip_1.mov", "ss": 3, "dur": 6.5, "label": "Clip 1"},
+  {"src": "broll/clip_2.mov", "ss": 8, "label": "Clip 2"}
+ ],
+ "music": {"path": "music/your_licensed_track.mp3", "start": 40, "label": "Music bed"},
+ "layers": [
+  {"t": 1.0, "label": "whoosh", "sfx": "whoosh"},
+  {"t": 1.4, "label": "pop", "sfx": "pop"},
+  {"t": 1.8, "label": "click", "sfx": "click"},
+  {"t": 2.2, "label": "camera flash", "sfx": "flash"},
+  {"t": 6.9, "label": "whoosh", "sfx": "whoosh"},
+  {"t": 7.3, "label": "magic dust", "sfx": "magic"},
+  {"t": 7.8, "label": "pop", "sfx": "pop"},
+  {"t": 8.3, "label": "click", "sfx": "click"},
+  {"t": 10.4, "label": "pop", "sfx": "pop"}
+ ]
+}

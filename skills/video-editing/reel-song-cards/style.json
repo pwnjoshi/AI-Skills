@@ -1,0 +1,279 @@
+{
+ "fonts": {
+  "title": [
+   "seguibl.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "card_title": [
+   "seguibl.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "card_artist": [
+   "seguisb.ttf",
+   "segoeui.ttf",
+   "arial.ttf",
+   "Arial.ttf",
+   "DejaVuSans.ttf"
+  ],
+  "cover": [
+   "georgiab.ttf",
+   "Georgia Bold.ttf",
+   "DejaVuSerif-Bold.ttf",
+   "BOD_B.TTF",
+   "seguibl.ttf",
+   "arialbd.ttf",
+   "Arial Bold.ttf",
+   "DejaVuSans-Bold.ttf"
+  ],
+  "tag": [
+   "seguisb.ttf",
+   "segoeui.ttf",
+   "arial.ttf",
+   "Arial.ttf",
+   "DejaVuSans.ttf"
+  ],
+  "cap": [
+   "seguisb.ttf",
+   "segoeui.ttf",
+   "arial.ttf",
+   "Arial.ttf",
+   "DejaVuSans.ttf"
+  ]
+ },
+ "colors": {
+  "white": [
+   255,
+   255,
+   255
+  ],
+  "cream": [
+   255,
+   226,
+   178
+  ],
+  "amber": [
+   255,
+   176,
+   84
+  ],
+  "shadow": [
+   6,
+   4,
+   2
+  ],
+  "card": [
+   24,
+   19,
+   16
+  ],
+  "card_line": [
+   70,
+   56,
+   44
+  ],
+  "artist": [
+   196,
+   182,
+   164
+  ]
+ },
+ "cover_palettes": [
+  [
+   [
+    255,
+    140,
+    66
+   ],
+   [
+    120,
+    32,
+    70
+   ]
+  ],
+  [
+   [
+    46,
+    64,
+    120
+   ],
+   [
+    12,
+    14,
+    34
+   ]
+  ],
+  [
+   [
+    236,
+    98,
+    92
+   ],
+   [
+    44,
+    18,
+    60
+   ]
+  ],
+  [
+   [
+    244,
+    196,
+    110
+   ],
+   [
+    150,
+    64,
+    30
+   ]
+  ],
+  [
+   [
+    64,
+    150,
+    140
+   ],
+   [
+    14,
+    40,
+    46
+   ]
+  ],
+  [
+   [
+    200,
+    120,
+    220
+   ],
+   [
+    40,
+    26,
+    80
+   ]
+  ],
+  [
+   [
+    230,
+    230,
+    214
+   ],
+   [
+    130,
+    120,
+    100
+   ]
+  ],
+  [
+   [
+    255,
+    96,
+    60
+   ],
+   [
+    20,
+    20,
+    24
+   ]
+  ]
+ ],
+ "songs": {
+  "grade": {
+   "darken": 0.84,
+   "gamma": 1.18,
+   "warm": [
+    1.04,
+    0.93,
+    0.76
+   ],
+   "desat": 0.18,
+   "lift": [
+    14,
+    8,
+    2
+   ],
+   "vignette": 0.62,
+   "vig_r0": 0.3,
+   "vig_r1": 0.95,
+   "lamp": [
+    0.12,
+    0.3
+   ],
+   "lamp_color": [
+    255,
+    150,
+    70
+   ],
+   "lamp_alpha": 0.16,
+   "lamp_r": 0.55
+  },
+  "title": {
+   "y": 215,
+   "size": 74,
+   "max_lines": 2,
+   "max_w": 940,
+   "top_dim": 0.45,
+   "dim_reach": 520
+  },
+  "card": {
+   "w": 360,
+   "pad": 16,
+   "r": 26,
+   "title_size": 34,
+   "title_min": 24,
+   "artist_size": 25,
+   "gap": 10,
+   "shadow_blur": 18,
+   "shadow_alpha": 170,
+   "shadow_off": [
+    0,
+    14
+   ],
+   "cover_r": 16,
+   "x_margin": 30,
+   "y": -0.06,
+   "above_gap": 0.55,
+   "above_min_scale": 0.55,
+   "rest_rot": 3.0,
+   "pop": 0.34,
+   "from_scale": 0.55,
+   "enter_rot": 10,
+   "max_visible": 3,
+   "depth_dy": -46,
+   "depth_dx": 12,
+   "depth_scale": 0.07,
+   "depth_dark": 0.22,
+   "depth_t": 0.3,
+   "exit": 0.22,
+   "fly": 520,
+   "hold": 2.6,
+   "eq_bars": 4,
+   "eq_w": 6,
+   "eq_h": 22
+  },
+  "caption": {
+   "y": 1545,
+   "size": 44,
+   "max_words": 4,
+   "max_w": 0.84,
+   "alpha": 0.92,
+   "glow_px": 7
+  },
+  "position": "side"
+ },
+ "sfx": {
+  "pop": "assets/sfx/pop.wav",
+  "whoosh": "assets/sfx/whoosh.wav"
+ },
+ "sfx_for": {
+  "card": "pop",
+  "card_out": "whoosh"
+ },
+ "sfx_db": {
+  "pop": -20,
+  "whoosh": -19
+ },
+ "lufs": -14
+}

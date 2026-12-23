@@ -1,0 +1,17 @@
+{
+  "look": "headline",
+  "video": "takes/talking_head_cut.mp4",
+  "voice": "takes/talking_head_voice.wav",
+  "face": {"cx": 0.42, "cy": 0.40, "h": 0.30},
+  "title": "Two free passes to *re:Invent*",
+  "accent": ["free", "twice"],
+  "screen": "screens/page.png",
+  "events": [
+    {"type": "screen", "at": "twice", "dur": 2.4},
+    {"type": "pill", "at": "grant", "text": "All Builders Welcome Grant"},
+    {"type": "pill", "at": "advisor", "text": "Alumni advisor"},
+    {"type": "pill", "at": "conference", "text": "Pass worth over $2,000"}
+  ],
+  "music": {"path": "music/your_licensed_track.mp3", "start": 0, "db": -22},
+  "out": "headline_v1.mp4"
+}

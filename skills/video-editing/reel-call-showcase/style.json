@@ -1,0 +1,11 @@
+{
+  "fonts": {"sans": ["seguisb.ttf", "segoeui.ttf", "Arial Bold.ttf", "arialbd.ttf", "DejaVuSans-Bold.ttf"],
+            "accent": ["georgiaz.ttf", "georgiai.ttf", "Georgia Bold Italic.ttf", "Georgia Italic.ttf", "DejaVuSerif-BoldItalic.ttf", "DejaVuSerif-Italic.ttf"],
+            "ui": ["segoeui.ttf", "arial.ttf", "Arial.ttf", "DejaVuSans.ttf"]},
+  "colors": {"bg": [14, 34, 24], "text": [255, 255, 255], "accent": [120, 230, 150], "chrome": [32, 40, 36]},
+  "layout": {"margin": 40, "gap": 22, "cam_aspect": 1.25, "cam_y": 330, "bottom": 60, "radius": 34, "browser_bar": 70},
+  "captions": {"y": 150, "size": 70, "max_words": 4},
+  "sfx": {"click": "assets/sfx/click.wav"},
+  "sfx_db": -14,
+  "lufs": -14
+}

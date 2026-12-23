@@ -1,0 +1,26 @@
+{
+  "out": "letterbox_v1.mp4",
+  "seconds": 10,
+  "footage_dir": "clips",
+  "variant": "meme",
+  "layout": "letterbox",
+  "band_aspect": "16:9",
+  "clip": {
+    "src": "night_flight.mov",
+    "ss": 16,
+    "cx": 0.5,
+    "cy": 0.5
+  },
+  "top": "POV: the re:Invent 2026 trip starts with a night flight",
+  "phase2": {
+    "at": 5.0,
+    "mode": "swap",
+    "src": "arrival_sign.mov",
+    "ss": 8.5,
+    "cx": 0.5,
+    "cy": 0.05,
+    "top": "and then: welcome to Las Vegas",
+    "sfx": "whoosh"
+  },
+  "clip_audio": true
+}

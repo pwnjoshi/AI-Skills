@@ -1,0 +1,26 @@
+{
+  "video": "takes/talking_head_cut.mp4",
+  "voice": "takes/talking_head_cut.mp4",
+  "seconds": 11.3,
+  "mode": "exact",
+  "sync": "chars",
+  "lines": [
+    "ज़्यादातर लोग *$2,000* देते हैं",
+    "यहाँ अंदर आने के लिए",
+    "2.7 | और मेरी एंट्री *दो बार* हुई",
+    "बिल्कुल *फ्री*",
+    "5.3 | पिछले साल: All Builders Welcome *ग्रांट*",
+    "8.3 | इस साल उन्होंने *वापस* बुलाया,",
+    "*alumni advisor* बनाकर"
+  ],
+  "highlight": "box",
+  "title": "re:Invent 2026 · लास वेगास",
+  "grade": "warm",
+  "sfx": true,
+  "music": {
+    "path": "music/your_licensed_track.mp3",
+    "start": 30,
+    "db": -24
+  },
+  "out": "hindi_captions_v1.mp4"
+}

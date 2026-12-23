@@ -1,0 +1,171 @@
+{
+ "fonts": {
+  "devanagari": [
+   "Nirmala.ttc",
+   "NirmalaB.ttf",
+   "NotoSansDevanagari-Bold.ttf",
+   "NotoSansDevanagari[wdth,wght].ttf",
+   "NotoSansDevanagari-Regular.ttf",
+   "Kohinoor.ttc",
+   "KohinoorDevanagari.ttc",
+   "DevanagariMT.ttc",
+   "ITFDevanagari.ttc",
+   "Lohit-Devanagari.ttf",
+   "Mangal.ttf",
+   "mangalb.ttf"
+  ]
+ },
+ "font": {
+  "face_index": {},
+  "note": "First installed font from fonts.devanagari is used; in a .ttc the first face named Bold with Devanagari glyphs is picked (set face_index {\"file.ttc\": n} to override). Text is shaped by ffmpeg drawtext (harfbuzz), so PIL needs no libraqm."
+ },
+ "colors": {
+  "text": [
+   255,
+   255,
+   255
+  ],
+  "stroke": [
+   12,
+   12,
+   14
+  ],
+  "shadow": [
+   0,
+   0,
+   0
+  ],
+  "key_box": [
+   255,
+   214,
+   10
+  ],
+  "key_text": [
+   18,
+   18,
+   20
+  ],
+  "key_color": [
+   255,
+   214,
+   10
+  ],
+  "title_text": [
+   255,
+   255,
+   255
+  ],
+  "title_bg": [
+   14,
+   14,
+   16
+  ],
+  "title_dot": [
+   255,
+   214,
+   10
+  ]
+ },
+ "caption": {
+  "y": 1330,
+  "size": 92,
+  "min_size": 60,
+  "max_w": 0.9,
+  "max_words": 4,
+  "line_gap": 18,
+  "space": 0.3,
+  "stroke": 6,
+  "shadow_blur": 9,
+  "shadow_off": [
+   0,
+   7
+  ],
+  "shadow_alpha": 0.6,
+  "highlight": "box",
+  "box_pad": [
+   14,
+   10
+  ],
+  "box_radius": 18,
+  "box_tilt": -2.0,
+  "enter": 0.16,
+  "enter_scale": 0.86,
+  "key_pop": 0.18,
+  "hold_last": 0.5,
+  "min_chunk": 0.35,
+  "lead": 0.04
+ },
+ "title": {
+  "y": 196,
+  "size": 46,
+  "pad": [
+   30,
+   16
+  ],
+  "radius": 30,
+  "bg_alpha": 0.55,
+  "dot": 12,
+  "fade": 0.4
+ },
+ "grade": {
+  "warm": {
+   "r": 1.05,
+   "g": 1.0,
+   "b": 0.92,
+   "lift": 10,
+   "gamma": 0.96,
+   "sat": 1.08,
+   "vignette": 0.22
+  }
+ },
+ "timing": {
+  "merge_gap": 0.25,
+  "punct_gap": 0.5,
+  "language_exact": "auto",
+  "language_auto": "hi",
+  "whisper_model": "small"
+ },
+ "stop_hi": [
+  "है",
+  "हैं",
+  "था",
+  "थी",
+  "थे",
+  "का",
+  "की",
+  "के",
+  "को",
+  "में",
+  "से",
+  "ने",
+  "पर",
+  "और",
+  "तो",
+  "भी",
+  "ही",
+  "कि",
+  "यह",
+  "वह",
+  "ये",
+  "वो",
+  "एक",
+  "हम",
+  "मैं",
+  "आप",
+  "लिए",
+  "कर",
+  "करने",
+  "बहुत",
+  "अब",
+  "जो",
+  "हुई",
+  "हुआ"
+ ],
+ "sfx": {
+  "pop": "assets/sfx/pop.wav"
+ },
+ "sfx_db": {
+  "pop": -27
+ },
+ "lufs": -14
+}

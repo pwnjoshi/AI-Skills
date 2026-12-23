@@ -1,0 +1,28 @@
+{
+  "layout": "auto",
+  "a": {
+    "video": "takes/camera_a.mp4",
+    "ss": 0,
+    "name": "Host",
+    "face": {
+      "cx": 0.42,
+      "cy": 0.4
+    }
+  },
+  "b": {
+    "video": "takes/camera_b.mov",
+    "ss": 1.0,
+    "name": "Guest",
+    "face": {
+      "cx": 0.5,
+      "cy": 0.42
+    }
+  },
+  "audio": "takes/mixed_audio.wav",
+  "seconds": 12.0,
+  "turns": "Most | A\nLast | B\nThis | A",
+  "punch_min": 2.8,
+  "show_title": "Your show name",
+  "progress": true,
+  "out": "podcast_v1.mp4"
+}
